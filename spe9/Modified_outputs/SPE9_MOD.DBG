@@ -1,0 +1,3201 @@
+
+
+
+ ########  #          ######   #           #
+ #         #         #      #   #         # 
+ #####     #         #      #    #   #   #  
+ #         #         #      #     # # # #   
+ #         #######    ######       #   #    
+
+Flow is a simulator for fully implicit three-phase black-oil flow, and is part of OPM.
+For more information visit: https://opm-project.org 
+
+Flow Version     =  2025.10 (Ubuntu 24.04.3 LTS: 2025.10-1~noble)
+Machine name     =  VMware-Ubuntu (Number of logical cores: 32, Memory size: 7893.74 MB) 
+Operating system =  Linux x86_64 (Kernel: 6.14.0-37-generic, #37~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 20 10:25:38 UTC 2 )
+Build time       =  
+User             =  huangk
+Simulation started on 17-12-2025 at 18:08:09 hrs
+Using 1 MPI processes with 2 OMP threads on each 
+Parameters used by Flow:
+# [known parameters which were specified at run-time]
+EclDeckFileName="/home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA" # default: ""
+OutputDir="/home/huangk/Documents/opm-data-master/spe9/Modified_outputs" # default: ""
+# [parameters which were specified at compile-time]
+AcceleratorMode="none"
+ActionParsingStrictness="normal"
+AddCorners="0"
+AllowDistributedWells="0"
+AllowSplittingInactiveWells="1"
+AlternativeWellRateInit="1"
+CheckGroupConstraintsInnerWellIterations="1"
+CheckSatfuncConsistency="1"
+ContinueOnConvergenceError="0"
+ConvergenceMonitoring="0"
+ConvergenceMonitoringCutOff="6"
+ConvergenceMonitoringDecayFactor="0.75"
+CprReuseInterval="30"
+CprReuseSetup="4"
+CprWeightsThreadParallel="0"
+DbhpMaxRel="1"
+DebugEmitCellPartition="0"
+DebugVerbosityLevel="1"
+DpMaxRel="0.3"
+DsMax="0.2"
+DwellFractionMax="0.2"
+EclOutputDoublePrecision="0"
+EclOutputInterval="-1"
+EdgeConformal="0"
+EdgeWeightsMethod="transmissibility"
+EnableAdaptiveTimeStepping="1"
+EnableAsyncEclOutput="1"
+EnableAsyncVtkOutput="1"
+EnableDriftCompensation="0"
+EnableDryRun="auto"
+EnableEclOutput="1"
+EnableEsmry="0"
+EnableGravity="1"
+EnableGridAdaptation="0"
+EnableIntensiveQuantityCache="1"
+EnableLoggingFalloutWarning="0"
+EnableOpmRstFile="0"
+EnableStorageCache="1"
+EnableTerminalOutput="1"
+EnableThermodynamicHints="0"
+EnableTuning="0"
+EnableVtkOutput="0"
+EnableWellOperabilityCheck="1"
+EnableWellOperabilityCheckIter="0"
+EnableWriteAllSolutions="0"
+EndTime="1e+100"
+ExplicitRockCompaction="0"
+ExternalPartition=""
+ForceDisableFluidInPlaceOutput="0"
+ForceDisableResvFluidInPlaceOutput="0"
+FullTimeStepInitially="0"
+GpuAwareMpi="0"
+GpuDeviceId="0"
+HyNeConfigFile="hybridNewtonConfig.json"
+IgnoreKeywords=""
+IluFillinLevel="0"
+IluRedblack="0"
+IluRelaxation="0.9"
+IluReorderSpheres="0"
+ImbalanceTol="1.1"
+InitialTimeStepInDays="1"
+InitialTimeStepSize="86400"
+InjMultDampMult="0.9"
+InjMultMinDampFactor="0.05"
+InjMultOscThreshold="0.1"
+InputSkipMode="100"
+LinearSolver="cprw"
+LinearSolverAccelerator="cpu"
+LinearSolverIgnoreConvergenceFailure="0"
+LinearSolverMaxIter="200"
+LinearSolverPrintJsonDefinition="1"
+LinearSolverReduction="0.01"
+LinearSolverRestart="40"
+LinearSolverVerbosity="0"
+LoadFile=""
+LoadStep="-1"
+LocalDomainsOrderingMeasure="maxpressure"
+LocalDomainsPartitionWellNeighborLevels="1"
+LocalDomainsPartitioningImbalance="1.03"
+LocalDomainsPartitioningMethod="zoltan"
+LocalSolveApproach="gauss-seidel"
+LocalToleranceScalingCnv="0.1"
+LocalToleranceScalingMb="1"
+LocalWellSolveControlSwitching="1"
+MatrixAddWellContributions="0"
+MaxInnerIterMsWells="100"
+MaxInnerIterWells="50"
+MaxLocalSolveIterations="20"
+MaxNewtonIterationsWithInnerWellIterations="8"
+MaxPressureChangeMsWells="1e+06"
+MaxResidualAllowed="1e+07"
+MaxSinglePrecisionDays="20"
+MaxTemperatureChange="5"
+MaxTimeStepDivisions="10"
+MaxTimeStepSize="inf"
+MaxWellStatusSwitchForWells="99"
+MaxWellStatusSwitchInInnerIterWells="99"
+MaxWelleqIter="30"
+MaximumNumberOfGroupSwitches="3"
+MaximumNumberOfWellSwitches="3"
+MaximumWaterSaturation="1"
+MetisParams="default"
+MiluVariant="ilu"
+MinStrictCnvIter="-1"
+MinStrictMbIter="-1"
+MinTimeStepBasedOnNewtonIterations="0"
+MinTimeStepBeforeShuttingProblematicWellsInDays="0.01"
+MinTimeStepSize="0"
+NetworkMaxOuterIterations="10"
+NetworkMaxPressureUpdateInBars="5"
+NetworkMaxStrictOuterIterations="10"
+NetworkMaxSubIterations="20"
+NetworkPressureUpdateDampingFactor="0.1"
+NewtonMaxError="1e+100"
+NewtonMaxIterations="20"
+NewtonMaxRelax="0.5"
+NewtonMinIterations="2"
+NewtonRelaxationType="dampen"
+NewtonTargetIterations="10"
+NewtonTolerance="0.01"
+NewtonVerbose="1"
+NewtonWriteConvergence="0"
+NlddLocalLinearSolver="ilu0"
+NlddLocalLinearSolverMaxIter="200"
+NlddLocalLinearSolverReduction="0.01"
+NlddNumInitialNewtonIter="1"
+NlddRelativeMobilityChangeTol="0.1"
+NonlinearSolver="newton"
+NumLocalDomains="0"
+NumOverlap="1"
+NumPressurePointsEquil="2000"
+NumSatfuncConsistencySamplePoints="5"
+NupcolGroupRateTolerance="0.001"
+OpenclIluParallel="1"
+OpenclPlatformId="0"
+OutputExtraConvergenceInfo="none"
+OutputInterval="1"
+OutputMode="all"
+OwnerCellsFirst="1"
+ParameterFile=""
+ParsingStrictness="normal"
+PartitionMethod="zoltanwell"
+PreSolveNetwork="1"
+PredeterminedTimeStepsFile=""
+PressureMax="1e+99"
+PressureMin="-1e+99"
+PressureScale="1"
+PriVarOscilationThreshold="1e-05"
+PrintParameters="2"
+ProjectSaturations="0"
+RegularizationFactorWells="100"
+RelaxedLinearSolverReduction="0.01"
+RelaxedMaxPvFraction="0.03"
+RelaxedPressureTolMsw="10000"
+RelaxedWellFlowTol="0.001"
+RestartTime="-1e+35"
+RestartWritingInterval="16777215"
+SaveFile=""
+SaveStep=""
+ScaleLinearSystem="0"
+SchedRestart="0"
+SerialPartitioning="0"
+ShutUnsolvableWells="1"
+Slave="0"
+SolveWelleqInitially="1"
+SolverContinueOnConvergenceFailure="0"
+SolverGrowthFactor="2"
+SolverMaxGrowth="3"
+SolverMaxRestarts="10"
+SolverMaxTimeStepInDays="365"
+SolverMinTimeStep="1e-12"
+SolverRestartFactor="0.33"
+SolverVerbosity="1"
+StrictInnerIterWells="40"
+StrictOuterIterWells="6"
+TemperatureMax="1e+09"
+TemperatureMin="0"
+ThreadsPerProcess="2"
+TimeStepAfterEventInDays="-1"
+TimeStepControl="pid+newtoniteration"
+TimeStepControlDecayDampingFactor="1"
+TimeStepControlDecayRate="0.75"
+TimeStepControlFileName="timesteps"
+TimeStepControlGrowthDampingFactor="3.2"
+TimeStepControlGrowthRate="1.25"
+TimeStepControlMaxReductionTimeStep="0.1"
+TimeStepControlParameters="0.125;0.25;0.125;0.75;0.25"
+TimeStepControlRejectCompletedStep="0"
+TimeStepControlSafetyFactor="0.8"
+TimeStepControlTargetIterations="30"
+TimeStepControlTargetNewtonIterations="8"
+TimeStepControlTolerance="0.1"
+TimeStepControlToleranceTestVersion="standard"
+TimeStepVerbosity="1"
+ToleranceCnv="0.01"
+ToleranceCnvEnergy="0.01"
+ToleranceCnvEnergyRelaxed="1"
+ToleranceCnvRelaxed="1"
+ToleranceEnergyBalance="1e-07"
+ToleranceEnergyBalanceRelaxed="1e-06"
+ToleranceMb="1e-07"
+ToleranceMbRelaxed="1e-06"
+TolerancePressureMsWells="1000"
+ToleranceWellControl="1e-07"
+ToleranceWells="0.0001"
+UpdateEquationsScaling="0"
+UseAverageDensityMsWells="0"
+UseGmres="0"
+UseHyNe="0"
+UseImplicitIpr="1"
+UseMultisegmentWell="1"
+UseUpdateStabilization="1"
+VerifyGpuAwareMpi="0"
+VtkWriteAverageMolarMasses="0"
+VtkWriteDensities="1"
+VtkWriteDiffusionCoefficients="0"
+VtkWriteDofIndex="0"
+VtkWriteEffectiveDiffusionCoefficients="0"
+VtkWriteExtrusionFactor="0"
+VtkWriteFilterVelocities="0"
+VtkWriteFugacities="0"
+VtkWriteFugacityCoeffs="0"
+VtkWriteGasDissolutionFactor="0"
+VtkWriteGasFormationVolumeFactor="0"
+VtkWriteGasSaturationPressure="0"
+VtkWriteIntrinsicPermeabilities="0"
+VtkWriteMassFractions="0"
+VtkWriteMobilities="0"
+VtkWriteMolarities="0"
+VtkWriteMoleFractions="1"
+VtkWriteOilFormationVolumeFactor="0"
+VtkWriteOilSaturationPressure="0"
+VtkWriteOilVaporizationFactor="0"
+VtkWritePorosity="1"
+VtkWritePotentialGradients="0"
+VtkWritePressures="1"
+VtkWritePrimaryVars="0"
+VtkWritePrimaryVarsMeaning="0"
+VtkWriteProcessRank="0"
+VtkWriteRelativePermeabilities="1"
+VtkWriteSaturatedGasOilVaporizationFactor="0"
+VtkWriteSaturatedOilGasDissolutionFactor="0"
+VtkWriteSaturationRatios="0"
+VtkWriteSaturations="1"
+VtkWriteTemperature="1"
+VtkWriteTortuosities="0"
+VtkWriteTotalMassFractions="0"
+VtkWriteTotalMoleFractions="0"
+VtkWriteTracerConcentration="0"
+VtkWriteViscosities="0"
+VtkWriteWaterFormationVolumeFactor="0"
+WaterOnlyThreshold="1"
+WellGroupConstraintsMaxIterations="1"
+ZoltanImbalanceTol="1.1"
+ZoltanParams="graph"
+ZoltanPhgEdgeSizeThreshold="0.35"
+
+Reading deck file '/home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA'
+    0 Reading RUNSPEC  in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 33
+    1 Reading TITLE    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 35
+    2 Reading DIMENS   in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 38
+    3 Reading OIL      in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 40
+    4 Reading WATER    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 41
+    5 Reading GAS      in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 42
+    6 Reading DISGAS   in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 43
+    7 Reading FIELD    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 48
+    8 Reading START    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 50
+    9 Reading WELLDIMS in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 53
+   10 Reading TABDIMS  in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 63
+   11 Reading EQLDIMS  in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 68
+   12 Reading UNIFOUT  in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 75
+   13 Reading GRID     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 77
+   14 Reading NOECHO   in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 81
+   15 Reading DX       in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 82
+   16 Reading DY       in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 85
+   17 Reading DZ       in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 88
+   18 Reading TOPS     in /home/huangk/Documents/opm-data-master/spe9/TOPSVALUES.DATA line 22
+   19 Reading ECHO     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 115
+   20 Reading PORO     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 119
+   21 Reading PERMX    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 1021
+   22 Reading PERMY    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 1923
+   23 Reading PERMZ    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 2825
+   24 Reading PROPS    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3729
+   25 Reading PVTW     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3731
+   26 Reading ROCK     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3747
+   27 Reading DENSITY  in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3761
+   28 Reading PVTO     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3776
+   29 Reading PVDG     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3804
+   30 Reading SGOF     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3828
+   31 Reading SWOF     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3853
+   32 Reading SOLUTION in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3905
+   33 Reading EQUIL    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3907
+   34 Reading RSVD     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3929
+   35 Reading SUMMARY  in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3945
+   36 Reading FGOR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3948
+   37 Reading FOPR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3950
+   38 Reading FGPR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3952
+   39 Reading FWPR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3954
+   40 Reading BPR      in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3956
+   41 Reading BGSAT    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3960
+   42 Reading BWSAT    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3964
+   43 Reading WBHP     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3975
+   44 Reading WGIR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3977
+   45 Reading WGPR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3981
+   46 Reading WOIR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3985
+   47 Reading WOPR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3989
+   48 Reading WWIR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3993
+   49 Reading WWPR     in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 3997
+   50 Reading SCHEDULE in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4002
+   51 Reading RPTRST   in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4004
+   52 Reading WELSPECS in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4006
+   53 Reading COMPDAT  in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4047
+   54 Reading WCONINJE in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4085
+   55 Reading WCONPROD in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4093
+   56 Reading TSTEP    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4104
+   57 Reading WCONPROD in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4109
+   58 Reading TSTEP    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4114
+   59 Reading WCONPROD in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4119
+   60 Reading TSTEP    in /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4124
+Unsupported keywords or keyword items:
+
+  NOECHO: keyword not supported
+  In file: /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA, line 81
+
+  ECHO: keyword not supported
+  In file: /home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA, line 115
+
+Creating grid from keywords DX, DY, DZ and TOPS
+3 fluid phases are active
+
+Processing dynamic information from
+/home/huangk/Documents/opm-data-master/spe9/SPE9_MOD.DATA line 4002
+Initializing report step 0/90 at 2015-01-01 0 DAYS line 4002
+Processing keyword RPTRST at line 4004
+Processing keyword WELSPECS at line 4006
+Processing keyword COMPDAT at line 4047
+Processing keyword WCONINJE at line 4085
+Processing keyword WCONPROD at line 4093
+Complete report step 1 (10 DAYS) at 2015-01-11 (0 DAYS)
+
+Initializing report step 2/90 at 2015-01-11 (0 DAYS) line 4104
+Complete report step 2 (10 DAYS) at 2015-01-21 (10 DAYS)
+
+Initializing report step 3/90 at 2015-01-21 (10 DAYS) line 4104
+Complete report step 3 (10 DAYS) at 2015-01-31 (20 DAYS)
+
+Initializing report step 4/90 at 2015-01-31 (20 DAYS) line 4104
+Complete report step 4 (10 DAYS) at 2015-02-10 (30 DAYS)
+
+Initializing report step 5/90 at 2015-02-10 (30 DAYS) line 4104
+Complete report step 5 (10 DAYS) at 2015-02-20 (40 DAYS)
+Report limit reached, see PRT-file for remaining Schedule initialization.
+
+Initializing report step 6/90 at 2015-02-20 (40 DAYS) line 4104
+Complete report step 6 (10 DAYS) at 2015-03-02 (50 DAYS)
+
+Initializing report step 7/90 at 2015-03-02 (50 DAYS) line 4104
+Complete report step 7 (10 DAYS) at 2015-03-12 (60 DAYS)
+
+Initializing report step 8/90 at 2015-03-12 (60 DAYS) line 4104
+Complete report step 8 (10 DAYS) at 2015-03-22 (70 DAYS)
+
+Initializing report step 9/90 at 2015-03-22 (70 DAYS) line 4104
+Complete report step 9 (10 DAYS) at 2015-04-01 (80 DAYS)
+
+Initializing report step 10/90 at 2015-04-01 (80 DAYS) line 4104
+Complete report step 10 (10 DAYS) at 2015-04-11 (90 DAYS)
+
+Initializing report step 11/90 at 2015-04-11 (90 DAYS) line 4104
+Complete report step 11 (10 DAYS) at 2015-04-21 (100 DAYS)
+
+Initializing report step 12/90 at 2015-04-21 (100 DAYS) line 4104
+Complete report step 12 (10 DAYS) at 2015-05-01 (110 DAYS)
+
+Initializing report step 13/90 at 2015-05-01 (110 DAYS) line 4104
+Complete report step 13 (10 DAYS) at 2015-05-11 (120 DAYS)
+
+Initializing report step 14/90 at 2015-05-11 (120 DAYS) line 4104
+Complete report step 14 (10 DAYS) at 2015-05-21 (130 DAYS)
+
+Initializing report step 15/90 at 2015-05-21 (130 DAYS) line 4104
+Complete report step 15 (10 DAYS) at 2015-05-31 (140 DAYS)
+
+Initializing report step 16/90 at 2015-05-31 (140 DAYS) line 4104
+Complete report step 16 (10 DAYS) at 2015-06-10 (150 DAYS)
+
+Initializing report step 17/90 at 2015-06-10 (150 DAYS) line 4104
+Complete report step 17 (10 DAYS) at 2015-06-20 (160 DAYS)
+
+Initializing report step 18/90 at 2015-06-20 (160 DAYS) line 4104
+Complete report step 18 (10 DAYS) at 2015-06-30 (170 DAYS)
+
+Initializing report step 19/90 at 2015-06-30 (170 DAYS) line 4104
+Complete report step 19 (10 DAYS) at 2015-07-10 (180 DAYS)
+
+Initializing report step 20/90 at 2015-07-10 (180 DAYS) line 4104
+Complete report step 20 (10 DAYS) at 2015-07-20 (190 DAYS)
+
+Initializing report step 21/90 at 2015-07-20 (190 DAYS) line 4104
+Complete report step 21 (10 DAYS) at 2015-07-30 (200 DAYS)
+
+Initializing report step 22/90 at 2015-07-30 (200 DAYS) line 4104
+Complete report step 22 (10 DAYS) at 2015-08-09 (210 DAYS)
+
+Initializing report step 23/90 at 2015-08-09 (210 DAYS) line 4104
+Complete report step 23 (10 DAYS) at 2015-08-19 (220 DAYS)
+
+Initializing report step 24/90 at 2015-08-19 (220 DAYS) line 4104
+Complete report step 24 (10 DAYS) at 2015-08-29 (230 DAYS)
+
+Initializing report step 25/90 at 2015-08-29 (230 DAYS) line 4104
+Complete report step 25 (10 DAYS) at 2015-09-08 (240 DAYS)
+
+Initializing report step 26/90 at 2015-09-08 (240 DAYS) line 4104
+Complete report step 26 (10 DAYS) at 2015-09-18 (250 DAYS)
+
+Initializing report step 27/90 at 2015-09-18 (250 DAYS) line 4104
+Complete report step 27 (10 DAYS) at 2015-09-28 (260 DAYS)
+
+Initializing report step 28/90 at 2015-09-28 (260 DAYS) line 4104
+Complete report step 28 (10 DAYS) at 2015-10-08 (270 DAYS)
+
+Initializing report step 29/90 at 2015-10-08 (270 DAYS) line 4104
+Complete report step 29 (10 DAYS) at 2015-10-18 (280 DAYS)
+
+Initializing report step 30/90 at 2015-10-18 (280 DAYS) line 4104
+Complete report step 30 (10 DAYS) at 2015-10-28 (290 DAYS)
+
+Initializing report step 31/90 at 2015-10-28 (290 DAYS) line 4104
+Processing keyword WCONPROD at line 4109
+Complete report step 31 (10 DAYS) at 2015-11-07 (300 DAYS)
+
+Initializing report step 32/90 at 2015-11-07 (300 DAYS) line 4114
+Complete report step 32 (10 DAYS) at 2015-11-17 (310 DAYS)
+
+Initializing report step 33/90 at 2015-11-17 (310 DAYS) line 4114
+Complete report step 33 (10 DAYS) at 2015-11-27 (320 DAYS)
+
+Initializing report step 34/90 at 2015-11-27 (320 DAYS) line 4114
+Complete report step 34 (10 DAYS) at 2015-12-07 (330 DAYS)
+
+Initializing report step 35/90 at 2015-12-07 (330 DAYS) line 4114
+Complete report step 35 (10 DAYS) at 2015-12-17 (340 DAYS)
+
+Initializing report step 36/90 at 2015-12-17 (340 DAYS) line 4114
+Complete report step 36 (10 DAYS) at 2015-12-27 (350 DAYS)
+
+Initializing report step 37/90 at 2015-12-27 (350 DAYS) line 4114
+Processing keyword WCONPROD at line 4119
+Complete report step 37 (10 DAYS) at 2016-01-06 (360 DAYS)
+
+Initializing report step 38/90 at 2016-01-06 (360 DAYS) line 4124
+Complete report step 38 (10 DAYS) at 2016-01-16 (370 DAYS)
+
+Initializing report step 39/90 at 2016-01-16 (370 DAYS) line 4124
+Complete report step 39 (10 DAYS) at 2016-01-26 (380 DAYS)
+
+Initializing report step 40/90 at 2016-01-26 (380 DAYS) line 4124
+Complete report step 40 (10 DAYS) at 2016-02-05 (390 DAYS)
+
+Initializing report step 41/90 at 2016-02-05 (390 DAYS) line 4124
+Complete report step 41 (10 DAYS) at 2016-02-15 (400 DAYS)
+
+Initializing report step 42/90 at 2016-02-15 (400 DAYS) line 4124
+Complete report step 42 (10 DAYS) at 2016-02-25 (410 DAYS)
+
+Initializing report step 43/90 at 2016-02-25 (410 DAYS) line 4124
+Complete report step 43 (10 DAYS) at 2016-03-06 (420 DAYS)
+
+Initializing report step 44/90 at 2016-03-06 (420 DAYS) line 4124
+Complete report step 44 (10 DAYS) at 2016-03-16 (430 DAYS)
+
+Initializing report step 45/90 at 2016-03-16 (430 DAYS) line 4124
+Complete report step 45 (10 DAYS) at 2016-03-26 (440 DAYS)
+
+Initializing report step 46/90 at 2016-03-26 (440 DAYS) line 4124
+Complete report step 46 (10 DAYS) at 2016-04-05 (450 DAYS)
+
+Initializing report step 47/90 at 2016-04-05 (450 DAYS) line 4124
+Complete report step 47 (10 DAYS) at 2016-04-15 (460 DAYS)
+
+Initializing report step 48/90 at 2016-04-15 (460 DAYS) line 4124
+Complete report step 48 (10 DAYS) at 2016-04-25 (470 DAYS)
+
+Initializing report step 49/90 at 2016-04-25 (470 DAYS) line 4124
+Complete report step 49 (10 DAYS) at 2016-05-05 (480 DAYS)
+
+Initializing report step 50/90 at 2016-05-05 (480 DAYS) line 4124
+Complete report step 50 (10 DAYS) at 2016-05-15 (490 DAYS)
+
+Initializing report step 51/90 at 2016-05-15 (490 DAYS) line 4124
+Complete report step 51 (10 DAYS) at 2016-05-25 (500 DAYS)
+
+Initializing report step 52/90 at 2016-05-25 (500 DAYS) line 4124
+Complete report step 52 (10 DAYS) at 2016-06-04 (510 DAYS)
+
+Initializing report step 53/90 at 2016-06-04 (510 DAYS) line 4124
+Complete report step 53 (10 DAYS) at 2016-06-14 (520 DAYS)
+
+Initializing report step 54/90 at 2016-06-14 (520 DAYS) line 4124
+Complete report step 54 (10 DAYS) at 2016-06-24 (530 DAYS)
+
+Initializing report step 55/90 at 2016-06-24 (530 DAYS) line 4124
+Complete report step 55 (10 DAYS) at 2016-07-04 (540 DAYS)
+
+Initializing report step 56/90 at 2016-07-04 (540 DAYS) line 4124
+Complete report step 56 (10 DAYS) at 2016-07-14 (550 DAYS)
+
+Initializing report step 57/90 at 2016-07-14 (550 DAYS) line 4124
+Complete report step 57 (10 DAYS) at 2016-07-24 (560 DAYS)
+
+Initializing report step 58/90 at 2016-07-24 (560 DAYS) line 4124
+Complete report step 58 (10 DAYS) at 2016-08-03 (570 DAYS)
+
+Initializing report step 59/90 at 2016-08-03 (570 DAYS) line 4124
+Complete report step 59 (10 DAYS) at 2016-08-13 (580 DAYS)
+
+Initializing report step 60/90 at 2016-08-13 (580 DAYS) line 4124
+Complete report step 60 (10 DAYS) at 2016-08-23 (590 DAYS)
+
+Initializing report step 61/90 at 2016-08-23 (590 DAYS) line 4124
+Complete report step 61 (10 DAYS) at 2016-09-02 (600 DAYS)
+
+Initializing report step 62/90 at 2016-09-02 (600 DAYS) line 4124
+Complete report step 62 (10 DAYS) at 2016-09-12 (610 DAYS)
+
+Initializing report step 63/90 at 2016-09-12 (610 DAYS) line 4124
+Complete report step 63 (10 DAYS) at 2016-09-22 (620 DAYS)
+
+Initializing report step 64/90 at 2016-09-22 (620 DAYS) line 4124
+Complete report step 64 (10 DAYS) at 2016-10-02 (630 DAYS)
+
+Initializing report step 65/90 at 2016-10-02 (630 DAYS) line 4124
+Complete report step 65 (10 DAYS) at 2016-10-12 (640 DAYS)
+
+Initializing report step 66/90 at 2016-10-12 (640 DAYS) line 4124
+Complete report step 66 (10 DAYS) at 2016-10-22 (650 DAYS)
+
+Initializing report step 67/90 at 2016-10-22 (650 DAYS) line 4124
+Complete report step 67 (10 DAYS) at 2016-11-01 (660 DAYS)
+
+Initializing report step 68/90 at 2016-11-01 (660 DAYS) line 4124
+Complete report step 68 (10 DAYS) at 2016-11-11 (670 DAYS)
+
+Initializing report step 69/90 at 2016-11-11 (670 DAYS) line 4124
+Complete report step 69 (10 DAYS) at 2016-11-21 (680 DAYS)
+
+Initializing report step 70/90 at 2016-11-21 (680 DAYS) line 4124
+Complete report step 70 (10 DAYS) at 2016-12-01 (690 DAYS)
+
+Initializing report step 71/90 at 2016-12-01 (690 DAYS) line 4124
+Complete report step 71 (10 DAYS) at 2016-12-11 (700 DAYS)
+
+Initializing report step 72/90 at 2016-12-11 (700 DAYS) line 4124
+Complete report step 72 (10 DAYS) at 2016-12-21 (710 DAYS)
+
+Initializing report step 73/90 at 2016-12-21 (710 DAYS) line 4124
+Complete report step 73 (10 DAYS) at 2016-12-31 (720 DAYS)
+
+Initializing report step 74/90 at 2016-12-31 (720 DAYS) line 4124
+Complete report step 74 (10 DAYS) at 2017-01-10 (730 DAYS)
+
+Initializing report step 75/90 at 2017-01-10 (730 DAYS) line 4124
+Complete report step 75 (10 DAYS) at 2017-01-20 (740 DAYS)
+
+Initializing report step 76/90 at 2017-01-20 (740 DAYS) line 4124
+Complete report step 76 (10 DAYS) at 2017-01-30 (750 DAYS)
+
+Initializing report step 77/90 at 2017-01-30 (750 DAYS) line 4124
+Complete report step 77 (10 DAYS) at 2017-02-09 (760 DAYS)
+
+Initializing report step 78/90 at 2017-02-09 (760 DAYS) line 4124
+Complete report step 78 (10 DAYS) at 2017-02-19 (770 DAYS)
+
+Initializing report step 79/90 at 2017-02-19 (770 DAYS) line 4124
+Complete report step 79 (10 DAYS) at 2017-03-01 (780 DAYS)
+
+Initializing report step 80/90 at 2017-03-01 (780 DAYS) line 4124
+Complete report step 80 (10 DAYS) at 2017-03-11 (790 DAYS)
+
+Initializing report step 81/90 at 2017-03-11 (790 DAYS) line 4124
+Complete report step 81 (10 DAYS) at 2017-03-21 (800 DAYS)
+
+Initializing report step 82/90 at 2017-03-21 (800 DAYS) line 4124
+Complete report step 82 (10 DAYS) at 2017-03-31 (810 DAYS)
+
+Initializing report step 83/90 at 2017-03-31 (810 DAYS) line 4124
+Complete report step 83 (10 DAYS) at 2017-04-10 (820 DAYS)
+
+Initializing report step 84/90 at 2017-04-10 (820 DAYS) line 4124
+Complete report step 84 (10 DAYS) at 2017-04-20 (830 DAYS)
+
+Initializing report step 85/90 at 2017-04-20 (830 DAYS) line 4124
+Complete report step 85 (10 DAYS) at 2017-04-30 (840 DAYS)
+
+Initializing report step 86/90 at 2017-04-30 (840 DAYS) line 4124
+Complete report step 86 (10 DAYS) at 2017-05-10 (850 DAYS)
+
+Initializing report step 87/90 at 2017-05-10 (850 DAYS) line 4124
+Complete report step 87 (10 DAYS) at 2017-05-20 (860 DAYS)
+
+Initializing report step 88/90 at 2017-05-20 (860 DAYS) line 4124
+Complete report step 88 (10 DAYS) at 2017-05-30 (870 DAYS)
+
+Initializing report step 89/90 at 2017-05-30 (870 DAYS) line 4124
+Complete report step 89 (10 DAYS) at 2017-06-09 (880 DAYS)
+
+Initializing report step 90/90 at 2017-06-09 (880 DAYS) line 4124
+Complete report step 90 (10 DAYS) at 2017-06-19 (890 DAYS)
+
+
+Processing grid
+Total number of active cells: 9000 / total pore volume: 1036529517 RB
+
+Property tree for linear solvers:
+{
+    "maxiter": "20",
+    "tol": "0.0050000000000000001",
+    "verbosity": "0",
+    "solver": "bicgstab",
+    "preconditioner": {
+        "type": "cprw",
+        "use_well_weights": "false",
+        "add_wells": "true",
+        "weight_type": "trueimpes",
+        "pre_smooth": "0",
+        "post_smooth": "1",
+        "finesmoother": {
+            "type": "paroverilu0",
+            "relaxation": "1"
+        },
+        "verbosity": "0",
+        "coarsesolver": {
+            "maxiter": "1",
+            "tol": "0.10000000000000001",
+            "solver": "loopsolver",
+            "verbosity": "0",
+            "preconditioner": {
+                "type": "amg",
+                "alpha": "0.33333333333300003",
+                "relaxation": "1",
+                "iterations": "1",
+                "coarsenTarget": "1200",
+                "pre_smooth": "1",
+                "post_smooth": "1",
+                "beta": "0",
+                "smoother": "ilu0",
+                "verbosity": "0",
+                "maxlevel": "15",
+                "skip_isolated": "0",
+                "accumulate": "1",
+                "prolongationdamping": "1",
+                "maxdistance": "2",
+                "maxconnectivity": "15",
+                "maxaggsize": "6",
+                "minaggsize": "4"
+            }
+        }
+    }
+}
+
+
+
+================ Starting main simulation loop ===============
+
+
+
+---------------    Simulation step number 0    ---------------
+      Current time (days)     0
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  0/90 at day 0/900, date = 01-Jan-2015
+Using Newton nonlinear solver.
+Restart file written for report step  0/90, date = 01-Jan-2015 00:00:00
+
+Starting time step 0, stepsize 1 days, at day 0/10, date = 01-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.015e-05  4.805e-06  3.039e-05  1.883e-02  1.134e-02  1.426e-02
+Linear system blocksize: 3 size:    9000 block nonzeroes:     74130
+   1  5.053e-07  2.868e-09  2.623e-06  1.564e-03  3.026e-03  1.186e-03
+   2  3.022e-07  9.028e-10  3.313e-08  2.659e-04  7.838e-05  3.183e-05
+   3  1.412e-11  1.052e-11  3.898e-12  7.882e-07  6.278e-08  5.978e-07
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 11.765383426169295 days
+Suggested next time step size (from iteration target): 3 days
+ Newton its= 3, linearizations= 4 (0.1sec), linear its=  4 (0.1sec)
+
+Starting time step 1, stepsize 3 days, at day 1/10, date = 02-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  1.208e-04  1.452e-05  9.161e-05  2.917e-03  2.744e-03  2.213e-03
+   1  2.232e-06  2.631e-08  1.155e-05  5.324e-03  2.259e-03  4.058e-03
+   2  7.339e-07  4.174e-09  8.490e-08  6.421e-04  4.145e-06  5.720e-05
+   3  1.148e-08  4.766e-12  1.531e-09  8.105e-05  1.423e-08  7.231e-06
+Overall linear iterations used: 5
+Suggested next time step size (from PID controller): 10.049262791403281 days
+Suggested next time step size (from iteration target): 9 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  5 (0.0sec)
+
+Starting time step 2, stepsize 6 days, at day 4/10, date = 05-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  2.416e-04  2.892e-05  1.841e-04  9.330e-03  9.151e-03  7.110e-03
+   1  1.277e-05  1.334e-07  6.811e-05  4.756e-03  3.848e-03  4.595e-03
+   2  6.640e-06  6.185e-08  8.093e-07  1.596e-03  1.165e-04  2.457e-04
+   3  8.756e-08  1.759e-09  1.411e-08  1.673e-04  9.503e-07  1.512e-05
+Overall linear iterations used: 5
+Suggested next time step size (from PID controller): 21.303546411930625 days
+Suggested next time step size (from iteration target): 18 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  5 (0.0sec)
+Sub steps started at time = 0 (days)
+ step[ 0 ] = 1 (days)
+ step[ 1 ] = 3 (days)
+ step[ 2 ] = 6 (days)
+sub steps end time = 10 (days)
+Suggested next step size = 18 (days)
+
+Time step took 0.359408 seconds; total solver time 0.359408 seconds.
+
+
+
+---------------    Simulation step number 1    ---------------
+      Current time (days)     10
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  1/90 at day 10/900, date = 11-Jan-2015
+
+Starting time step 0, stepsize 10 days, at day 10/20, date = 11-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.043e-04  4.807e-05  3.103e-04  1.986e-02  1.964e-02  1.524e-02
+   1  2.197e-05  2.034e-07  1.193e-04  1.050e-02  7.518e-03  8.139e-03
+   2  1.009e-05  3.085e-09  1.243e-06  2.434e-03  1.396e-03  1.460e-03
+   3  5.062e-08  1.518e-09  1.710e-09  1.815e-04  5.083e-06  6.393e-05
+Overall linear iterations used: 6
+Suggested next time step size (from PID controller): 34.839980200089265 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  6 (0.0sec)
+Sub steps started at time = 10 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 20 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.107611 seconds; total solver time 0.467019 seconds.
+
+
+
+---------------    Simulation step number 2    ---------------
+      Current time (days)     20
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  2/90 at day 20/900, date = 21-Jan-2015
+
+Starting time step 0, stepsize 10 days, at day 20/30, date = 21-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.045e-04  4.797e-05  3.128e-04  2.009e-02  1.990e-02  1.555e-02
+   1  1.028e-05  1.973e-07  5.607e-05  1.393e-02  2.566e-03  1.086e-02
+   2  2.664e-06  2.427e-08  2.976e-07  1.077e-03  2.684e-04  8.393e-04
+   3  1.390e-08  1.305e-09  1.429e-09  4.045e-05  5.494e-07  3.463e-06
+Overall linear iterations used: 6
+Suggested next time step size (from PID controller): 40.756721882293185 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  6 (0.1sec)
+Sub steps started at time = 20 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 30 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.112603 seconds; total solver time 0.579622 seconds.
+
+
+
+---------------    Simulation step number 3    ---------------
+      Current time (days)     30
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  3/90 at day 30/900, date = 31-Jan-2015
+
+Starting time step 0, stepsize 10 days, at day 30/40, date = 31-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.045e-04  4.793e-05  3.145e-04  1.974e-02  1.959e-02  1.538e-02
+   1  6.986e-06  1.342e-07  3.864e-05  1.146e-02  3.781e-03  8.976e-03
+   2  1.548e-06  3.718e-08  8.405e-08  4.411e-04  2.170e-04  1.902e-04
+   3  1.522e-09  1.096e-09  3.566e-11  2.399e-05  1.629e-07  7.611e-06
+Overall linear iterations used: 5
+Suggested next time step size (from PID controller): 42.80905012220109 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  5 (0.0sec)
+Sub steps started at time = 30 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 40 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.108206 seconds; total solver time 0.687828 seconds.
+
+
+
+---------------    Simulation step number 4    ---------------
+      Current time (days)     40
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  4/90 at day 40/900, date = 10-Feb-2015
+
+Starting time step 0, stepsize 10 days, at day 40/50, date = 10-Feb-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.041e-04  4.793e-05  3.156e-04  1.819e-02  1.806e-02  1.424e-02
+   1  6.397e-06  2.322e-08  3.444e-05  1.022e-02  3.755e-03  8.045e-03
+   2  5.288e-07  5.050e-08  4.158e-08  1.355e-03  1.045e-04  1.066e-03
+   3  2.481e-09  3.783e-10  1.188e-09  1.284e-05  6.167e-07  5.335e-06
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 45.580488100488665 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  4 (0.0sec)
+Sub steps started at time = 40 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 50 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.104598 seconds; total solver time 0.792426 seconds.
+
+
+
+---------------    Simulation step number 5    ---------------
+      Current time (days)     50
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  5/90 at day 50/900, date = 20-Feb-2015
+
+Starting time step 0, stepsize 10 days, at day 50/60, date = 20-Feb-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.043e-04  4.794e-05  3.169e-04  1.522e-02  1.512e-02  1.197e-02
+   1  4.762e-06  1.011e-07  2.691e-05  1.524e-02  6.555e-03  1.203e-02
+   2  3.392e-07  4.351e-08  6.264e-08  4.344e-04  1.047e-04  2.233e-04
+   3  8.177e-10  2.068e-10  1.419e-10  1.649e-05  7.140e-08  5.637e-06
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 48.351009735613104 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  4 (0.0sec)
+Sub steps started at time = 50 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 60 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.102576 seconds; total solver time 0.895001 seconds.
+
+
+
+---------------    Simulation step number 6    ---------------
+      Current time (days)     60
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  6/90 at day 60/900, date = 02-Mar-2015
+
+Starting time step 0, stepsize 10 days, at day 60/70, date = 02-Mar-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.044e-04  4.794e-05  3.179e-04  1.277e-02  1.268e-02  1.008e-02
+   1  3.538e-06  1.113e-07  2.001e-05  6.606e-03  1.707e-03  5.234e-03
+   2  3.050e-07  5.858e-08  5.654e-08  2.701e-04  3.375e-05  1.488e-04
+   3  5.571e-10  6.524e-11  2.837e-10  9.754e-06  4.303e-07  1.378e-06
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 50.96086125893372 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  4 (0.0sec)
+Sub steps started at time = 60 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 70 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.102026 seconds; total solver time 0.997027 seconds.
+
+
+
+---------------    Simulation step number 7    ---------------
+      Current time (days)     70
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  7/90 at day 70/900, date = 12-Mar-2015
+
+Starting time step 0, stepsize 10 days, at day 70/80, date = 12-Mar-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.037e-04  4.795e-05  3.180e-04  1.075e-02  1.068e-02  8.515e-03
+   1  2.411e-06  8.292e-08  1.404e-05  2.721e-03  3.093e-04  2.162e-03
+   2  9.804e-08  2.130e-08  8.247e-09  1.519e-04  5.577e-06  2.403e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 53.31934790166524 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 70 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 80 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.081594 seconds; total solver time 1.078622 seconds.
+
+
+
+---------------    Simulation step number 8    ---------------
+      Current time (days)     80
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  8/90 at day 80/900, date = 22-Mar-2015
+
+Starting time step 0, stepsize 10 days, at day 80/90, date = 22-Mar-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.039e-04  4.795e-05  3.187e-04  9.285e-03  9.225e-03  7.376e-03
+   1  2.114e-06  5.362e-08  1.221e-05  1.093e-03  5.522e-04  1.425e-03
+Linear system blocksize: 3 size:    9000 block nonzeroes:     74130
+   2  1.155e-07  2.781e-08  3.509e-08  9.933e-05  3.105e-06  2.410e-05
+   3  5.746e-10  2.845e-10  5.185e-10  1.065e-05  3.197e-08  1.319e-06
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 55.4871026462995 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  4 (0.1sec)
+Sub steps started at time = 80 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 90 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.123397 seconds; total solver time 1.202019 seconds.
+
+
+
+---------------    Simulation step number 9    ---------------
+      Current time (days)     90
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step  9/90 at day 90/900, date = 01-Apr-2015
+
+Starting time step 0, stepsize 10 days, at day 90/100, date = 01-Apr-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.029e-04  4.795e-05  3.183e-04  1.070e-02  1.065e-02  8.524e-03
+   1  1.750e-06  5.841e-09  9.439e-06  5.853e-03  1.036e-03  4.673e-03
+   2  9.247e-08  2.881e-08  2.846e-08  8.649e-05  1.516e-05  3.150e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 57.21780090675579 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 90 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 100 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.086769 seconds; total solver time 1.288788 seconds.
+
+
+
+---------------    Simulation step number 10    ---------------
+      Current time (days)     100
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 10/90 at day 100/900, date = 11-Apr-2015
+
+Starting time step 0, stepsize 10 days, at day 100/110, date = 11-Apr-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.026e-04  4.795e-05  3.185e-04  1.188e-02  1.184e-02  9.485e-03
+   1  1.894e-06  1.415e-08  1.015e-05  5.801e-04  5.423e-03  8.442e-04
+   2  5.507e-08  2.169e-08  3.302e-08  6.177e-05  4.425e-05  4.942e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 58.79283413411906 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 100 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 110 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.081402 seconds; total solver time 1.370189 seconds.
+
+
+
+---------------    Simulation step number 11    ---------------
+      Current time (days)     110
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 11/90 at day 110/900, date = 21-Apr-2015
+
+Starting time step 0, stepsize 10 days, at day 110/120, date = 21-Apr-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.025e-04  4.794e-05  3.186e-04  1.039e-02  1.037e-02  8.313e-03
+   1  1.408e-06  2.254e-08  7.727e-06  1.235e-03  1.994e-04  9.901e-04
+   2  4.559e-08  2.640e-08  3.106e-08  4.050e-05  2.823e-06  1.714e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 60.197041299868204 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 110 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 120 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.084972 seconds; total solver time 1.455161 seconds.
+
+
+
+---------------    Simulation step number 12    ---------------
+      Current time (days)     120
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 12/90 at day 120/900, date = 01-May-2015
+
+Starting time step 0, stepsize 10 days, at day 120/130, date = 01-May-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.023e-04  4.793e-05  3.188e-04  9.394e-03  9.363e-03  7.532e-03
+   1  1.079e-06  3.119e-08  5.769e-06  2.354e-03  2.721e-04  1.891e-03
+   2  3.501e-08  1.671e-08  2.534e-08  4.441e-05  1.998e-06  8.144e-06
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 61.30034635069899 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 120 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 130 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.087384 seconds; total solver time 1.542545 seconds.
+
+
+
+---------------    Simulation step number 13    ---------------
+      Current time (days)     130
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 13/90 at day 130/900, date = 11-May-2015
+
+Starting time step 0, stepsize 10 days, at day 130/140, date = 11-May-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.022e-04  4.792e-05  3.189e-04  8.536e-03  8.508e-03  6.858e-03
+   1  9.713e-07  3.304e-08  5.238e-06  7.183e-04  2.532e-04  6.922e-04
+   2  2.433e-08  1.527e-08  1.719e-08  2.983e-05  1.485e-06  1.118e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 62.30587680805851 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 130 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 140 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.082811 seconds; total solver time 1.625356 seconds.
+
+
+
+---------------    Simulation step number 14    ---------------
+      Current time (days)     140
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 14/90 at day 140/900, date = 21-May-2015
+
+Starting time step 0, stepsize 10 days, at day 140/150, date = 21-May-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.022e-04  4.790e-05  3.191e-04  7.783e-03  7.759e-03  6.265e-03
+   1  8.172e-07  4.589e-08  4.261e-06  1.068e-03  5.179e-04  1.267e-03
+   2  9.694e-10  4.935e-09  9.818e-09  3.125e-05  2.654e-06  1.132e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 63.11251016527522 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 140 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 150 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.089272 seconds; total solver time 1.714628 seconds.
+
+
+
+---------------    Simulation step number 15    ---------------
+      Current time (days)     150
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 15/90 at day 150/900, date = 31-May-2015
+
+Starting time step 0, stepsize 10 days, at day 150/160, date = 31-May-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.022e-04  4.787e-05  3.193e-04  7.275e-03  7.253e-03  5.867e-03
+   1  7.779e-07  4.249e-08  4.107e-06  3.416e-03  3.445e-04  2.760e-03
+   2  2.487e-08  1.266e-08  1.601e-08  9.509e-05  7.573e-06  7.681e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 63.97362817322206 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 150 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 160 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.086410 seconds; total solver time 1.801038 seconds.
+
+
+
+---------------    Simulation step number 16    ---------------
+      Current time (days)     160
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 16/90 at day 160/900, date = 10-Jun-2015
+
+Starting time step 0, stepsize 10 days, at day 160/170, date = 10-Jun-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.020e-04  4.783e-05  3.196e-04  6.771e-03  6.753e-03  5.470e-03
+   1  5.407e-07  4.848e-08  2.821e-06  4.907e-03  3.986e-04  3.971e-03
+   2  2.219e-08  1.601e-08  1.838e-08  4.447e-05  1.164e-05  3.598e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 64.48501359502569 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 160 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 170 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.083801 seconds; total solver time 1.884840 seconds.
+
+
+
+---------------    Simulation step number 17    ---------------
+      Current time (days)     170
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 17/90 at day 170/900, date = 20-Jun-2015
+
+Starting time step 0, stepsize 10 days, at day 170/180, date = 20-Jun-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.021e-04  4.779e-05  3.198e-04  6.280e-03  6.260e-03  5.082e-03
+   1  8.488e-07  4.880e-08  4.631e-06  1.210e-03  3.672e-04  9.807e-04
+   2  3.215e-08  1.789e-08  1.829e-08  2.661e-05  2.208e-06  8.226e-06
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 65.14726647003751 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 170 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 180 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.077082 seconds; total solver time 1.961922 seconds.
+
+
+
+---------------    Simulation step number 18    ---------------
+      Current time (days)     180
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 18/90 at day 180/900, date = 30-Jun-2015
+
+Starting time step 0, stepsize 10 days, at day 180/190, date = 30-Jun-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.019e-04  4.773e-05  3.199e-04  5.824e-03  5.806e-03  4.720e-03
+   1  3.909e-07  2.702e-08  2.207e-06  5.912e-04  5.063e-04  5.169e-04
+   2  2.863e-09  2.533e-09  2.639e-09  7.419e-06  1.493e-06  6.018e-06
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 65.67278794842944 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 180 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 190 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.096715 seconds; total solver time 2.058637 seconds.
+
+
+
+---------------    Simulation step number 19    ---------------
+      Current time (days)     190
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 19/90 at day 190/900, date = 10-Jul-2015
+
+Starting time step 0, stepsize 10 days, at day 190/200, date = 10-Jul-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.018e-04  4.766e-05  3.200e-04  5.884e-03  5.865e-03  4.777e-03
+   1  4.851e-07  2.917e-08  2.673e-06  1.872e-03  9.665e-04  1.522e-03
+   2  1.472e-08  7.220e-09  1.013e-08  1.892e-05  1.429e-06  8.665e-06
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 66.01263207906736 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 190 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 200 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.083838 seconds; total solver time 2.142475 seconds.
+
+
+
+---------------    Simulation step number 20    ---------------
+      Current time (days)     200
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 20/90 at day 200/900, date = 20-Jul-2015
+
+Starting time step 0, stepsize 10 days, at day 200/210, date = 20-Jul-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.018e-04  4.759e-05  3.200e-04  5.962e-03  5.942e-03  4.848e-03
+   1  9.441e-07  2.702e-08  5.036e-06  2.972e-04  6.804e-05  6.527e-03
+   2  3.803e-08  1.386e-08  1.870e-07  2.642e-05  1.626e-06  3.928e-03
+   3  2.045e-09  1.019e-09  5.529e-10  1.024e-05  1.170e-07  1.612e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 66.65686607945364 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 200 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 210 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.109111 seconds; total solver time 2.251586 seconds.
+
+
+
+---------------    Simulation step number 21    ---------------
+      Current time (days)     210
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 21/90 at day 210/900, date = 30-Jul-2015
+
+Starting time step 0, stepsize 10 days, at day 210/220, date = 30-Jul-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.018e-04  4.751e-05  3.202e-04  6.057e-03  6.040e-03  4.933e-03
+   1  2.913e-07  1.393e-08  1.684e-06  4.259e-04  1.310e-04  5.427e-04
+   2  3.201e-09  3.017e-09  2.731e-09  7.315e-06  9.472e-07  5.860e-06
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 66.993966251951 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 210 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 220 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080059 seconds; total solver time 2.331645 seconds.
+
+
+
+---------------    Simulation step number 22    ---------------
+      Current time (days)     220
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 22/90 at day 220/900, date = 09-Aug-2015
+
+Starting time step 0, stepsize 10 days, at day 220/230, date = 09-Aug-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.017e-04  4.742e-05  3.204e-04  6.202e-03  6.186e-03  5.059e-03
+   1  3.939e-07  1.490e-08  2.262e-06  2.222e-03  6.930e-04  1.815e-03
+Linear system blocksize: 3 size:    9000 block nonzeroes:     74130
+   2  1.227e-08  5.479e-09  8.801e-09  2.413e-05  4.441e-06  4.173e-06
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 67.23792138638908 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 220 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 230 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.091185 seconds; total solver time 2.422830 seconds.
+
+
+
+---------------    Simulation step number 23    ---------------
+      Current time (days)     230
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 23/90 at day 230/900, date = 19-Aug-2015
+
+Starting time step 0, stepsize 10 days, at day 230/240, date = 19-Aug-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.016e-04  4.733e-05  3.205e-04  6.373e-03  6.358e-03  5.207e-03
+   1  5.580e-07  3.005e-09  3.243e-06  4.628e-04  7.993e-05  4.522e-04
+   2  1.400e-08  6.755e-09  9.284e-09  3.712e-05  6.950e-07  2.912e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 67.72044039941497 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 230 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 240 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080764 seconds; total solver time 2.503594 seconds.
+
+
+
+---------------    Simulation step number 24    ---------------
+      Current time (days)     240
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 24/90 at day 240/900, date = 29-Aug-2015
+
+Starting time step 0, stepsize 10 days, at day 240/250, date = 29-Aug-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.016e-04  4.725e-05  3.206e-04  6.527e-03  6.514e-03  5.340e-03
+   1  3.915e-07  4.339e-09  2.139e-06  5.267e-04  6.309e-05  2.488e-03
+   2  1.625e-08  5.737e-09  1.394e-08  1.265e-05  9.266e-07  1.408e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.04515905228045 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 240 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 250 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.081411 seconds; total solver time 2.585005 seconds.
+
+
+
+---------------    Simulation step number 25    ---------------
+      Current time (days)     250
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 25/90 at day 250/900, date = 08-Sep-2015
+
+Starting time step 0, stepsize 10 days, at day 250/260, date = 08-Sep-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.016e-04  4.717e-05  3.207e-04  6.662e-03  6.650e-03  5.459e-03
+   1  2.435e-07  9.816e-09  1.318e-06  1.617e-03  1.901e-04  3.315e-03
+   2  1.667e-08  1.548e-08  1.317e-08  8.705e-06  2.209e-06  2.004e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.45217359165429 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 250 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 260 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.079040 seconds; total solver time 2.664045 seconds.
+
+
+
+---------------    Simulation step number 26    ---------------
+      Current time (days)     260
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 26/90 at day 260/900, date = 18-Sep-2015
+
+Starting time step 0, stepsize 10 days, at day 260/270, date = 18-Sep-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.016e-04  4.708e-05  3.210e-04  6.799e-03  6.788e-03  5.579e-03
+   1  3.130e-07  2.005e-09  2.323e-06  1.199e-03  1.691e-04  8.608e-03
+   2  1.886e-08  3.027e-08  1.710e-08  2.502e-05  3.171e-05  5.332e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.64737723969398 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 260 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 270 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.085237 seconds; total solver time 2.749281 seconds.
+
+
+
+---------------    Simulation step number 27    ---------------
+      Current time (days)     270
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 27/90 at day 270/900, date = 28-Sep-2015
+
+Starting time step 0, stepsize 10 days, at day 270/280, date = 28-Sep-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.016e-04  4.700e-05  3.212e-04  6.948e-03  6.939e-03  5.711e-03
+   1  4.368e-07  7.760e-09  2.631e-06  2.332e-03  5.378e-04  5.822e-03
+   2  1.628e-08  2.245e-08  1.491e-08  1.826e-05  2.499e-06  1.482e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 69.02618518806386 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 270 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 280 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.076717 seconds; total solver time 2.825998 seconds.
+
+
+
+---------------    Simulation step number 28    ---------------
+      Current time (days)     280
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 28/90 at day 280/900, date = 08-Oct-2015
+
+Starting time step 0, stepsize 10 days, at day 280/290, date = 08-Oct-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.015e-04  4.692e-05  3.213e-04  7.045e-03  7.038e-03  5.798e-03
+   1  2.202e-07  1.197e-08  1.283e-06  1.099e-03  2.269e-03  7.814e-03
+   2  2.759e-08  2.809e-08  2.371e-08  1.545e-05  6.520e-06  1.965e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 69.26255303959842 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 280 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 290 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.072273 seconds; total solver time 2.898271 seconds.
+
+
+
+---------------    Simulation step number 29    ---------------
+      Current time (days)     290
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 29/90 at day 290/900, date = 18-Oct-2015
+
+Starting time step 0, stepsize 10 days, at day 290/300, date = 18-Oct-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.015e-04  4.683e-05  3.215e-04  6.557e-03  6.548e-03  5.404e-03
+   1  1.573e-07  1.102e-08  8.478e-07  1.042e-03  3.635e-04  4.656e-03
+   2  6.813e-09  5.306e-09  5.278e-09  6.490e-06  1.101e-06  1.323e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 69.22979664004453 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 290 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 300 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080261 seconds; total solver time 2.978532 seconds.
+
+
+
+---------------    Simulation step number 30    ---------------
+      Current time (days)     300
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 30/90 at day 300/900, date = 28-Oct-2015
+
+Starting time step 0, stepsize 10 days, at day 300/310, date = 28-Oct-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  2.671e-05  4.827e-05  2.140e-05  1.753e-01  8.609e-03  1.392e-01
+   1  3.367e-06  4.786e-07  7.926e-09  1.354e-02  9.122e-04  1.632e-02
+   2  4.713e-08  6.227e-08  4.578e-08  2.411e-04  3.138e-05  1.891e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.08315379786241 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 300 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 310 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.085671 seconds; total solver time 3.064202 seconds.
+
+
+
+---------------    Simulation step number 31    ---------------
+      Current time (days)     310
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 31/90 at day 310/900, date = 07-Nov-2015
+
+Starting time step 0, stepsize 10 days, at day 310/320, date = 07-Nov-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  2.207e-05  4.831e-05  1.775e-05  9.933e-03  5.033e-03  7.919e-03
+   1  1.102e-06  2.261e-07  1.991e-07  1.340e-03  4.808e-05  8.074e-03
+   2  2.728e-08  3.196e-08  2.308e-08  3.363e-05  8.889e-06  2.620e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 85.96818635850438 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 310 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 320 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.077646 seconds; total solver time 3.141848 seconds.
+
+
+
+---------------    Simulation step number 32    ---------------
+      Current time (days)     320
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 32/90 at day 320/900, date = 17-Nov-2015
+
+Starting time step 0, stepsize 10 days, at day 320/330, date = 17-Nov-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  2.643e-05  4.832e-05  2.124e-05  4.350e-03  4.406e-03  3.588e-03
+   1  6.860e-07  1.004e-07  9.086e-08  6.400e-04  7.204e-05  5.097e-03
+   2  1.896e-08  2.013e-08  1.564e-08  1.368e-05  4.905e-06  1.457e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 83.785979604142 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 320 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 330 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080104 seconds; total solver time 3.221952 seconds.
+
+
+
+---------------    Simulation step number 33    ---------------
+      Current time (days)     330
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 33/90 at day 330/900, date = 27-Nov-2015
+
+Starting time step 0, stepsize 10 days, at day 330/340, date = 27-Nov-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  2.644e-05  4.833e-05  2.125e-05  4.003e-03  4.045e-03  3.301e-03
+   1  9.802e-07  1.626e-08  4.460e-08  4.524e-04  4.432e-05  2.979e-03
+   2  3.222e-09  1.252e-10  2.524e-09  7.881e-06  3.123e-07  6.147e-06
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 85.76433347839351 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 330 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 340 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.085255 seconds; total solver time 3.307208 seconds.
+
+
+
+---------------    Simulation step number 34    ---------------
+      Current time (days)     340
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 34/90 at day 340/900, date = 07-Dec-2015
+
+Starting time step 0, stepsize 10 days, at day 340/350, date = 07-Dec-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  2.650e-05  4.833e-05  2.129e-05  3.715e-03  3.749e-03  3.062e-03
+   1  7.268e-07  2.563e-08  6.716e-08  3.729e-04  1.475e-04  7.767e-03
+   2  5.582e-09  9.020e-09  5.287e-09  1.585e-05  3.897e-06  1.239e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 88.2731657463302 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 340 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 350 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.091543 seconds; total solver time 3.398750 seconds.
+
+
+
+---------------    Simulation step number 35    ---------------
+      Current time (days)     350
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 35/90 at day 350/900, date = 17-Dec-2015
+
+Starting time step 0, stepsize 10 days, at day 350/360, date = 17-Dec-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  2.653e-05  4.832e-05  2.132e-05  3.446e-03  3.476e-03  2.839e-03
+   1  8.226e-07  5.490e-08  1.235e-07  3.741e-04  9.401e-05  1.136e-03
+   2  1.067e-10  2.478e-10  1.428e-10  9.931e-07  9.188e-07  1.558e-06
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 90.81683398031461 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 350 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 360 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.089060 seconds; total solver time 3.487810 seconds.
+
+
+
+---------------    Simulation step number 36    ---------------
+      Current time (days)     360
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 36/90 at day 360/900, date = 27-Dec-2015
+
+Starting time step 0, stepsize 10 days, at day 360/370, date = 27-Dec-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.007e-04  4.702e-05  3.220e-04  1.753e-01  6.755e-03  1.394e-01
+   1  7.915e-07  6.329e-07  5.193e-06  1.087e-02  2.235e-03  1.705e-02
+   2  1.601e-07  2.766e-10  1.138e-08  3.026e-03  4.114e-05  2.462e-03
+   3  2.091e-09  2.151e-09  1.419e-09  7.710e-06  2.888e-06  6.366e-06
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 49.5952569656502 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 360 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 370 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.115323 seconds; total solver time 3.603133 seconds.
+
+
+
+---------------    Simulation step number 37    ---------------
+      Current time (days)     370
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 37/90 at day 370/900, date = 06-Jan-2016
+
+Starting time step 0, stepsize 10 days, at day 370/380, date = 06-Jan-2016
+Restart file written for report step 37/90, date = 06-Jan-2016 00:00:00
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.055e-04  4.659e-05  3.252e-04  1.031e-02  5.692e-03  8.187e-03
+Linear system blocksize: 3 size:    9000 block nonzeroes:     74130
+   1  7.429e-07  2.049e-07  5.230e-06  2.239e-03  2.848e-04  1.124e-02
+   2  1.788e-08  3.786e-10  9.561e-09  7.844e-05  2.993e-06  2.674e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 69.89303859151573 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 370 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 380 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.085237 seconds; total solver time 3.688370 seconds.
+
+
+
+---------------    Simulation step number 38    ---------------
+      Current time (days)     380
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 38/90 at day 380/900, date = 16-Jan-2016
+
+Starting time step 0, stepsize 10 days, at day 380/390, date = 16-Jan-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.018e-04  4.642e-05  3.226e-04  5.949e-03  5.914e-03  4.915e-03
+   1  3.454e-07  4.842e-08  1.743e-06  4.077e-04  1.760e-04  5.685e-03
+   2  6.556e-09  2.671e-09  3.805e-09  2.406e-05  1.418e-06  1.383e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 66.28841454777277 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 380 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 390 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.084594 seconds; total solver time 3.772964 seconds.
+
+
+
+---------------    Simulation step number 39    ---------------
+      Current time (days)     390
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 39/90 at day 390/900, date = 26-Jan-2016
+
+Starting time step 0, stepsize 10 days, at day 390/400, date = 26-Jan-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.015e-04  4.629e-05  3.223e-04  6.273e-03  6.249e-03  5.190e-03
+   1  6.712e-07  1.035e-08  3.634e-06  1.240e-03  1.919e-04  6.640e-03
+   2  1.386e-08  4.612e-09  8.469e-09  3.173e-05  1.987e-06  1.296e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 67.19118495137668 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 390 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 400 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.076960 seconds; total solver time 3.849924 seconds.
+
+
+
+---------------    Simulation step number 40    ---------------
+      Current time (days)     400
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 40/90 at day 400/900, date = 05-Feb-2016
+
+Starting time step 0, stepsize 10 days, at day 400/410, date = 05-Feb-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.616e-05  3.224e-04  6.450e-03  6.433e-03  5.345e-03
+   1  7.925e-07  3.248e-08  4.550e-06  6.049e-04  8.999e-05  5.233e-03
+   2  1.118e-08  4.274e-09  6.552e-09  2.396e-05  5.278e-06  1.643e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 67.92534541243924 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 400 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 410 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.077345 seconds; total solver time 3.927269 seconds.
+
+
+
+---------------    Simulation step number 41    ---------------
+      Current time (days)     410
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 41/90 at day 410/900, date = 15-Feb-2016
+
+Starting time step 0, stepsize 10 days, at day 410/420, date = 15-Feb-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.600e-05  3.226e-04  6.558e-03  6.545e-03  5.443e-03
+   1  1.455e-07  4.784e-08  7.886e-07  6.984e-04  1.954e-04  2.079e-02
+   2  2.526e-08  3.961e-09  1.936e-08  4.325e-05  2.650e-06  3.733e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.42175198303838 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 410 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 420 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.079244 seconds; total solver time 4.006513 seconds.
+
+
+
+---------------    Simulation step number 42    ---------------
+      Current time (days)     420
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 42/90 at day 420/900, date = 25-Feb-2016
+
+Starting time step 0, stepsize 10 days, at day 420/430, date = 25-Feb-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.583e-05  3.228e-04  6.695e-03  6.685e-03  5.565e-03
+   1  8.487e-07  4.726e-08  7.828e-07  4.894e-03  1.454e-04  9.169e-03
+   2  1.152e-08  1.174e-08  1.136e-08  5.046e-05  1.702e-05  4.128e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.62119720422945 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 420 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 430 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.078228 seconds; total solver time 4.084741 seconds.
+
+
+
+---------------    Simulation step number 43    ---------------
+      Current time (days)     430
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 43/90 at day 430/900, date = 06-Mar-2016
+
+Starting time step 0, stepsize 10 days, at day 430/440, date = 06-Mar-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.569e-05  3.231e-04  6.875e-03  6.866e-03  5.723e-03
+   1  2.722e-07  4.968e-08  1.491e-06  5.539e-04  7.314e-04  1.005e-02
+   2  1.223e-08  8.521e-09  8.793e-09  4.977e-05  6.440e-06  4.144e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 69.09433468052958 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 430 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 440 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.082095 seconds; total solver time 4.166836 seconds.
+
+
+
+---------------    Simulation step number 44    ---------------
+      Current time (days)     440
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 44/90 at day 440/900, date = 16-Mar-2016
+
+Starting time step 0, stepsize 10 days, at day 440/450, date = 16-Mar-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.555e-05  3.234e-04  7.200e-03  6.525e-03  5.688e-03
+   1  3.434e-07  4.547e-08  1.886e-06  3.698e-04  1.998e-04  1.026e-02
+   2  8.714e-09  6.314e-09  5.510e-09  1.165e-05  4.597e-06  2.581e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 69.628237795028 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 440 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 450 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.073466 seconds; total solver time 4.240302 seconds.
+
+
+
+---------------    Simulation step number 45    ---------------
+      Current time (days)     450
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 45/90 at day 450/900, date = 26-Mar-2016
+
+Starting time step 0, stepsize 10 days, at day 450/460, date = 26-Mar-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.536e-05  3.238e-04  7.567e-03  6.014e-03  5.324e-03
+   1  6.494e-07  6.380e-08  3.295e-06  6.458e-04  2.241e-04  8.667e-03
+   2  5.082e-08  2.678e-08  4.428e-08  3.804e-05  9.103e-06  2.579e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.31515539606448 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 450 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 460 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.078612 seconds; total solver time 4.318914 seconds.
+
+
+
+---------------    Simulation step number 46    ---------------
+      Current time (days)     460
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 46/90 at day 460/900, date = 05-Apr-2016
+
+Starting time step 0, stepsize 10 days, at day 460/470, date = 05-Apr-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.013e-04  4.513e-05  3.242e-04  7.874e-03  5.677e-03  4.992e-03
+   1  2.532e-07  3.258e-08  1.028e-06  1.968e-03  5.162e-04  7.712e-03
+   2  2.125e-08  1.224e-08  1.773e-08  3.667e-05  4.270e-06  2.961e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.66395683886688 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 460 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 470 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.075858 seconds; total solver time 4.394772 seconds.
+
+
+
+---------------    Simulation step number 47    ---------------
+      Current time (days)     470
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 47/90 at day 470/900, date = 15-Apr-2016
+
+Starting time step 0, stepsize 10 days, at day 470/480, date = 15-Apr-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.487e-05  3.249e-04  8.141e-03  5.286e-03  4.695e-03
+   1  1.470e-07  3.616e-08  6.373e-07  1.092e-03  2.221e-04  2.611e-02
+   2  1.733e-08  1.870e-08  1.349e-08  1.120e-05  5.758e-06  5.412e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.73293626896559 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 470 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 480 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.076220 seconds; total solver time 4.470991 seconds.
+
+
+
+---------------    Simulation step number 48    ---------------
+      Current time (days)     480
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 48/90 at day 480/900, date = 25-Apr-2016
+
+Starting time step 0, stepsize 10 days, at day 480/490, date = 25-Apr-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.013e-04  4.458e-05  3.253e-04  8.396e-03  4.913e-03  4.383e-03
+   1  1.786e-07  3.508e-08  8.549e-07  1.360e-03  2.100e-04  8.859e-03
+   2  1.657e-08  9.771e-09  1.254e-08  9.007e-06  2.623e-06  2.437e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.83021022678079 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 480 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 490 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.089116 seconds; total solver time 4.560107 seconds.
+
+
+
+---------------    Simulation step number 49    ---------------
+      Current time (days)     490
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 49/90 at day 490/900, date = 05-May-2016
+
+Starting time step 0, stepsize 10 days, at day 490/500, date = 05-May-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.013e-04  4.427e-05  3.257e-04  8.626e-03  4.546e-03  4.081e-03
+   1  1.682e-07  4.214e-08  7.906e-07  4.630e-04  8.655e-04  7.394e-03
+   2  2.925e-08  2.655e-08  2.253e-08  1.724e-05  8.239e-06  2.443e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.92774660308442 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 490 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 500 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.085034 seconds; total solver time 4.645141 seconds.
+
+
+
+---------------    Simulation step number 50    ---------------
+      Current time (days)     500
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 50/90 at day 500/900, date = 15-May-2016
+
+Starting time step 0, stepsize 10 days, at day 500/510, date = 15-May-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.013e-04  4.394e-05  3.262e-04  8.784e-03  4.317e-03  3.889e-03
+   1  3.115e-07  5.407e-08  3.107e-06  5.361e-04  1.936e-04  3.605e-02
+   2  9.611e-09  4.480e-08  6.950e-08  9.464e-05  2.937e-05  9.193e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.01624010844117 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 500 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 510 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.081880 seconds; total solver time 4.727021 seconds.
+
+
+
+---------------    Simulation step number 51    ---------------
+      Current time (days)     510
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 51/90 at day 510/900, date = 25-May-2016
+
+Starting time step 0, stepsize 10 days, at day 510/520, date = 25-May-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.014e-04  4.357e-05  3.273e-04  8.847e-03  4.181e-03  3.825e-03
+   1  2.533e-07  4.614e-08  8.790e-07  1.744e-03  2.761e-04  1.134e-02
+   2  7.653e-09  3.625e-08  7.046e-09  6.032e-05  4.855e-06  4.906e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.3134407028185 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 510 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 520 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.085332 seconds; total solver time 4.812352 seconds.
+
+
+
+---------------    Simulation step number 52    ---------------
+      Current time (days)     520
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 52/90 at day 520/900, date = 04-Jun-2016
+
+Starting time step 0, stepsize 10 days, at day 520/530, date = 04-Jun-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.013e-04  4.319e-05  3.279e-04  8.814e-03  4.488e-03  4.074e-03
+Linear system blocksize: 3 size:    9000 block nonzeroes:     74130
+   1  3.829e-08  9.261e-09  1.549e-06  9.979e-04  3.272e-04  1.360e-02
+   2  3.553e-08  3.743e-08  2.755e-08  1.034e-05  8.329e-06  2.918e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 71.49847748331979 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 520 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 530 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.090365 seconds; total solver time 4.902717 seconds.
+
+
+
+---------------    Simulation step number 53    ---------------
+      Current time (days)     530
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 53/90 at day 530/900, date = 14-Jun-2016
+
+Starting time step 0, stepsize 10 days, at day 530/540, date = 14-Jun-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.013e-04  4.275e-05  3.287e-04  8.817e-03  4.661e-03  4.212e-03
+   1  4.621e-08  1.672e-08  4.054e-07  1.517e-03  3.448e-04  2.893e-02
+   2  4.378e-07  1.864e-08  3.581e-07  1.003e-02  8.952e-06  8.757e-03
+   3  1.221e-08  3.857e-09  1.195e-08  9.917e-05  9.668e-06  1.062e-04
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 71.64527601362929 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  4 (0.0sec)
+Sub steps started at time = 530 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 540 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.106874 seconds; total solver time 5.009591 seconds.
+
+
+
+---------------    Simulation step number 54    ---------------
+      Current time (days)     540
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 54/90 at day 540/900, date = 24-Jun-2016
+
+Starting time step 0, stepsize 10 days, at day 540/550, date = 24-Jun-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.016e-04  4.240e-05  3.297e-04  8.847e-03  4.548e-03  4.116e-03
+   1  1.587e-07  5.067e-08  7.130e-07  9.935e-04  4.643e-04  1.312e-02
+   2  4.203e-08  2.956e-08  3.340e-08  3.037e-05  5.423e-06  1.703e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.63920006017865 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 540 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 550 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.075921 seconds; total solver time 5.085512 seconds.
+
+
+
+---------------    Simulation step number 55    ---------------
+      Current time (days)     550
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 55/90 at day 550/900, date = 04-Jul-2016
+
+Starting time step 0, stepsize 10 days, at day 550/560, date = 04-Jul-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.016e-04  4.204e-05  3.306e-04  8.749e-03  4.406e-03  3.996e-03
+   1  6.675e-08  1.945e-08  3.113e-07  8.473e-04  1.123e-03  1.030e-02
+   2  2.330e-08  2.274e-08  2.117e-08  5.372e-05  1.003e-05  4.332e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.56961578278313 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 550 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 560 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.090919 seconds; total solver time 5.176431 seconds.
+
+
+
+---------------    Simulation step number 56    ---------------
+      Current time (days)     560
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 56/90 at day 560/900, date = 14-Jul-2016
+
+Starting time step 0, stepsize 10 days, at day 560/570, date = 14-Jul-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.017e-04  4.159e-05  3.318e-04  8.515e-03  4.240e-03  3.862e-03
+   1  6.928e-08  2.430e-08  3.719e-07  6.055e-04  5.266e-04  2.994e-02
+   2  1.383e-08  1.759e-08  9.805e-09  3.188e-05  4.082e-06  8.965e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.52321007053696 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 560 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 570 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.083873 seconds; total solver time 5.260304 seconds.
+
+
+
+---------------    Simulation step number 57    ---------------
+      Current time (days)     570
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 57/90 at day 570/900, date = 24-Jul-2016
+
+Starting time step 0, stepsize 10 days, at day 570/580, date = 24-Jul-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.017e-04  4.117e-05  3.329e-04  8.142e-03  4.096e-03  3.743e-03
+   1  1.422e-08  2.253e-08  2.295e-07  7.812e-04  2.786e-04  8.186e-03
+   2  1.167e-08  9.717e-09  8.224e-09  6.766e-05  2.805e-06  8.013e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.43918951473475 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 570 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 580 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080786 seconds; total solver time 5.341090 seconds.
+
+
+
+---------------    Simulation step number 58    ---------------
+      Current time (days)     580
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 58/90 at day 580/900, date = 03-Aug-2016
+
+Starting time step 0, stepsize 10 days, at day 580/590, date = 03-Aug-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.020e-04  4.076e-05  3.342e-04  8.078e-03  3.975e-03  3.646e-03
+   1  1.162e-08  2.326e-08  3.277e-07  1.087e-03  7.243e-05  1.193e-02
+   2  4.678e-09  3.179e-09  3.151e-09  1.885e-05  2.257e-06  3.645e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.43159717235358 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 580 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 590 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.079432 seconds; total solver time 5.420522 seconds.
+
+
+
+---------------    Simulation step number 59    ---------------
+      Current time (days)     590
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 59/90 at day 590/900, date = 13-Aug-2016
+
+Starting time step 0, stepsize 10 days, at day 590/600, date = 13-Aug-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.019e-04  4.038e-05  3.352e-04  8.009e-03  3.880e-03  3.570e-03
+   1  9.369e-08  2.164e-08  4.606e-07  1.400e-03  7.168e-05  1.010e-02
+   2  1.644e-08  1.323e-08  1.239e-08  1.219e-05  2.837e-06  1.610e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.39415884938329 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 590 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 600 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.075907 seconds; total solver time 5.496428 seconds.
+
+
+
+---------------    Simulation step number 60    ---------------
+      Current time (days)     600
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 60/90 at day 600/900, date = 23-Aug-2016
+
+Starting time step 0, stepsize 10 days, at day 600/610, date = 23-Aug-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.021e-04  4.004e-05  3.364e-04  8.102e-03  3.725e-03  3.438e-03
+   1  7.422e-09  5.618e-08  3.757e-07  8.005e-04  5.982e-04  1.183e-02
+   2  1.001e-08  1.207e-08  5.427e-09  1.678e-05  4.839e-05  2.792e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.37663589261258 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 600 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 610 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.081988 seconds; total solver time 5.578417 seconds.
+
+
+
+---------------    Simulation step number 61    ---------------
+      Current time (days)     610
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 61/90 at day 610/900, date = 02-Sep-2016
+
+Starting time step 0, stepsize 10 days, at day 610/620, date = 02-Sep-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.023e-04  3.975e-05  3.378e-04  8.624e-03  3.610e-03  3.544e-03
+   1  2.775e-08  1.736e-08  4.762e-07  5.141e-04  9.471e-04  7.531e-03
+   2  1.389e-08  1.573e-08  8.801e-09  2.765e-05  6.377e-06  3.524e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.34779250533941 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 610 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 620 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.079779 seconds; total solver time 5.658196 seconds.
+
+
+
+---------------    Simulation step number 62    ---------------
+      Current time (days)     620
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 62/90 at day 620/900, date = 12-Sep-2016
+
+Starting time step 0, stepsize 10 days, at day 620/630, date = 12-Sep-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.026e-04  3.948e-05  3.393e-04  9.811e-03  3.688e-03  3.613e-03
+   1  4.313e-09  2.322e-08  1.836e-07  6.832e-04  1.492e-04  6.682e-03
+   2  4.967e-09  2.910e-09  4.476e-08  3.084e-05  2.619e-06  1.211e-03
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.25910531625298 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 620 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 630 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.083141 seconds; total solver time 5.741337 seconds.
+
+
+
+---------------    Simulation step number 63    ---------------
+      Current time (days)     630
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 63/90 at day 630/900, date = 22-Sep-2016
+
+Starting time step 0, stepsize 10 days, at day 630/640, date = 22-Sep-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.019e-04  3.917e-05  3.401e-04  1.129e-02  3.749e-03  4.142e-03
+   1  8.793e-09  2.785e-08  1.128e-07  9.186e-04  1.461e-04  2.170e-02
+   2  1.187e-08  2.370e-09  7.800e-09  4.683e-05  1.608e-06  4.525e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.15702006083846 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 630 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 640 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.084120 seconds; total solver time 5.825458 seconds.
+
+
+
+---------------    Simulation step number 64    ---------------
+      Current time (days)     640
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 64/90 at day 640/900, date = 02-Oct-2016
+
+Starting time step 0, stepsize 10 days, at day 640/650, date = 02-Oct-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.021e-04  3.883e-05  3.417e-04  1.266e-02  3.791e-03  4.939e-03
+   1  1.088e-08  3.375e-08  1.137e-07  1.252e-03  1.138e-03  4.195e-02
+   2  4.527e-09  3.209e-09  3.483e-09  4.408e-05  7.848e-06  3.911e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.06124746538987 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 640 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 650 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080419 seconds; total solver time 5.905877 seconds.
+
+
+
+---------------    Simulation step number 65    ---------------
+      Current time (days)     650
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 65/90 at day 650/900, date = 12-Oct-2016
+
+Starting time step 0, stepsize 10 days, at day 650/660, date = 12-Oct-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.022e-04  3.846e-05  3.433e-04  1.396e-02  3.704e-03  5.339e-03
+   1  4.332e-09  3.470e-08  4.151e-07  3.518e-03  2.233e-04  1.259e-02
+   2  2.183e-08  9.680e-09  1.354e-08  4.143e-05  1.659e-05  5.256e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 71.00857653081884 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 650 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 660 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.078978 seconds; total solver time 5.984855 seconds.
+
+
+
+---------------    Simulation step number 66    ---------------
+      Current time (days)     660
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 66/90 at day 660/900, date = 22-Oct-2016
+
+Starting time step 0, stepsize 10 days, at day 660/670, date = 22-Oct-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.024e-04  3.807e-05  3.451e-04  1.511e-02  3.509e-03  5.730e-03
+   1  8.597e-09  3.536e-08  4.762e-07  3.332e-03  2.619e-04  1.338e-02
+Linear system blocksize: 3 size:    9000 block nonzeroes:     74130
+   2  2.307e-08  1.687e-08  1.164e-08  3.044e-05  1.011e-05  2.486e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.9079057178683 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 660 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 670 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.087412 seconds; total solver time 6.072267 seconds.
+
+
+
+---------------    Simulation step number 67    ---------------
+      Current time (days)     670
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 67/90 at day 670/900, date = 01-Nov-2016
+
+Starting time step 0, stepsize 10 days, at day 670/680, date = 01-Nov-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.018e-04  3.765e-05  3.462e-04  1.599e-02  3.494e-03  5.876e-03
+   1  1.407e-08  3.309e-08  3.725e-08  4.885e-03  2.631e-04  1.763e-02
+   2  9.028e-10  3.534e-09  1.087e-10  4.042e-05  2.225e-06  1.027e-03
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.85977425222154 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 670 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 680 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.083078 seconds; total solver time 6.155345 seconds.
+
+
+
+---------------    Simulation step number 68    ---------------
+      Current time (days)     680
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 68/90 at day 680/900, date = 11-Nov-2016
+
+Starting time step 0, stepsize 10 days, at day 680/690, date = 11-Nov-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.019e-04  3.719e-05  3.483e-04  1.654e-02  3.506e-03  5.849e-03
+   1  5.237e-09  3.221e-08  6.187e-07  7.337e-03  2.952e-05  1.443e-02
+   2  3.227e-08  1.513e-08  1.874e-08  3.476e-05  3.179e-06  1.161e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.77760315481528 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 680 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 690 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.072332 seconds; total solver time 6.227677 seconds.
+
+
+
+---------------    Simulation step number 69    ---------------
+      Current time (days)     690
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 69/90 at day 690/900, date = 21-Nov-2016
+
+Starting time step 0, stepsize 10 days, at day 690/700, date = 21-Nov-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.022e-04  3.672e-05  3.505e-04  1.661e-02  3.476e-03  5.876e-03
+   1  5.449e-08  3.551e-08  5.024e-07  2.877e-03  6.868e-04  6.111e-01
+   2  2.440e-07  2.248e-08  2.097e-07  9.581e-04  3.494e-04  8.223e-03
+   3  1.382e-10  2.407e-11  3.605e-10  5.422e-06  3.511e-07  2.757e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.64837702191016 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 690 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 700 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.102676 seconds; total solver time 6.330353 seconds.
+
+
+
+---------------    Simulation step number 70    ---------------
+      Current time (days)     700
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 70/90 at day 700/900, date = 01-Dec-2016
+
+Starting time step 0, stepsize 10 days, at day 700/710, date = 01-Dec-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.013e-04  3.623e-05  3.521e-04  1.679e-02  3.404e-03  5.833e-03
+   1  3.969e-10  4.093e-08  6.189e-07  9.170e-04  2.746e-03  2.811e-02
+   2  8.371e-09  1.513e-08  3.456e-09  4.768e-04  3.451e-05  3.885e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.46750662550538 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 700 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 710 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.077827 seconds; total solver time 6.408180 seconds.
+
+
+
+---------------    Simulation step number 71    ---------------
+      Current time (days)     710
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 71/90 at day 710/900, date = 11-Dec-2016
+
+Starting time step 0, stepsize 10 days, at day 710/720, date = 11-Dec-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.021e-04  3.572e-05  3.559e-04  1.652e-02  3.289e-03  5.811e-03
+   1  9.296e-09  3.904e-08  4.533e-07  1.177e-03  1.694e-04  4.252e-02
+   2  8.293e-09  6.098e-09  2.332e-09  5.269e-05  1.698e-06  6.477e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.3079591631598 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 710 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 720 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.083630 seconds; total solver time 6.491810 seconds.
+
+
+
+---------------    Simulation step number 72    ---------------
+      Current time (days)     720
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 72/90 at day 720/900, date = 21-Dec-2016
+
+Starting time step 0, stepsize 10 days, at day 720/730, date = 21-Dec-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.017e-04  3.517e-05  3.586e-04  1.550e-02  3.137e-03  5.930e-03
+   1  3.286e-09  3.941e-08  4.129e-07  7.094e-04  4.101e-04  1.953e-01
+   2  2.681e-09  1.213e-08  1.845e-08  1.452e-04  9.219e-06  9.625e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 70.20212127658684 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 720 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 730 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.071310 seconds; total solver time 6.563120 seconds.
+
+
+
+---------------    Simulation step number 73    ---------------
+      Current time (days)     730
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 73/90 at day 730/900, date = 31-Dec-2016
+
+Starting time step 0, stepsize 10 days, at day 730/740, date = 31-Dec-2016
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.019e-04  3.459e-05  3.614e-04  1.390e-02  3.080e-03  5.816e-03
+   1  4.994e-08  2.087e-08  5.732e-07  1.313e-03  2.389e-04  8.779e-03
+   2  2.119e-08  9.267e-09  1.133e-08  1.521e-05  2.230e-06  2.804e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 70.01807361704202 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 730 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 740 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.076175 seconds; total solver time 6.639295 seconds.
+
+
+
+---------------    Simulation step number 74    ---------------
+      Current time (days)     740
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 74/90 at day 740/900, date = 10-Jan-2017
+
+Starting time step 0, stepsize 10 days, at day 740/750, date = 10-Jan-2017
+Restart file written for report step 74/90, date = 10-Jan-2017 00:00:00
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.024e-04  3.396e-05  3.647e-04  1.280e-02  3.028e-03  5.888e-03
+   1  1.163e-08  2.080e-08  9.801e-07  8.785e-03  4.479e-04  1.553e-02
+   2  3.020e-08  2.863e-08  1.833e-08  2.822e-05  5.786e-06  3.116e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 69.95016165311331 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 740 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 750 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.081586 seconds; total solver time 6.720880 seconds.
+
+
+
+---------------    Simulation step number 75    ---------------
+      Current time (days)     750
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 75/90 at day 750/900, date = 20-Jan-2017
+
+Starting time step 0, stepsize 10 days, at day 750/760, date = 20-Jan-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.032e-04  3.334e-05  3.683e-04  1.328e-02  2.918e-03  6.047e-03
+   1  1.029e-08  1.865e-08  7.803e-07  5.167e-03  4.691e-05  1.050e-02
+   2  5.242e-09  4.783e-09  4.180e-09  8.026e-06  1.432e-06  1.560e-03
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 69.82508908340309 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 750 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 760 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.087647 seconds; total solver time 6.808527 seconds.
+
+
+
+---------------    Simulation step number 76    ---------------
+      Current time (days)     760
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 76/90 at day 760/900, date = 30-Jan-2017
+
+Starting time step 0, stepsize 10 days, at day 760/770, date = 30-Jan-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.029e-04  3.270e-05  3.710e-04  1.432e-02  2.992e-03  6.186e-03
+   1  2.464e-08  1.844e-08  7.195e-07  8.875e-03  1.199e-04  1.591e-02
+   2  2.250e-09  1.131e-08  3.442e-09  7.723e-05  2.995e-06  6.245e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 69.67893235604801 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 760 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 770 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.089417 seconds; total solver time 6.897944 seconds.
+
+
+
+---------------    Simulation step number 77    ---------------
+      Current time (days)     770
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 77/90 at day 770/900, date = 09-Feb-2017
+
+Starting time step 0, stepsize 10 days, at day 770/780, date = 09-Feb-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.027e-04  3.205e-05  3.738e-04  1.521e-02  3.057e-03  6.292e-03
+   1  3.172e-09  1.725e-08  7.917e-07  1.706e-03  2.644e-04  1.371e-02
+   2  1.355e-08  1.493e-08  9.184e-10  5.462e-05  3.110e-06  6.641e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 69.55537095132364 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 770 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 780 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080469 seconds; total solver time 6.978413 seconds.
+
+
+
+---------------    Simulation step number 78    ---------------
+      Current time (days)     780
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 78/90 at day 780/900, date = 19-Feb-2017
+
+Starting time step 0, stepsize 10 days, at day 780/790, date = 19-Feb-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.023e-04  3.138e-05  3.770e-04  1.575e-02  3.097e-03  6.409e-03
+   1  5.376e-08  2.275e-08  8.116e-07  3.635e-03  1.703e-04  8.664e-03
+   2  1.788e-08  8.674e-09  7.423e-09  2.293e-05  1.396e-05  6.372e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 69.35117842778779 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 780 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 790 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.087817 seconds; total solver time 7.066230 seconds.
+
+
+
+---------------    Simulation step number 79    ---------------
+      Current time (days)     790
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 79/90 at day 790/900, date = 01-Mar-2017
+
+Starting time step 0, stepsize 10 days, at day 790/800, date = 01-Mar-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.023e-04  3.073e-05  3.805e-04  1.616e-02  3.131e-03  6.573e-03
+   1  2.152e-08  3.389e-08  6.527e-07  4.501e-03  1.841e-04  1.373e-02
+   2  9.712e-10  8.395e-10  2.075e-09  3.224e-05  4.389e-06  1.301e-04
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 69.19032021002319 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 790 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 800 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.086126 seconds; total solver time 7.152355 seconds.
+
+
+
+---------------    Simulation step number 80    ---------------
+      Current time (days)     800
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 80/90 at day 800/900, date = 11-Mar-2017
+
+Starting time step 0, stepsize 10 days, at day 800/810, date = 11-Mar-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.024e-04  3.004e-05  3.847e-04  1.466e-02  3.175e-03  6.839e-03
+   1  6.886e-08  3.450e-08  6.942e-07  2.994e-03  5.031e-04  1.901e+00
+   2  4.834e-07  8.646e-08  6.733e-07  2.662e-03  4.470e-04  5.015e-02
+Linear system blocksize: 3 size:    9000 block nonzeroes:     74130
+   3  2.952e-08  1.211e-09  3.053e-08  1.765e-04  3.932e-05  1.177e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.85607680779273 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 800 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 810 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.103116 seconds; total solver time 7.255471 seconds.
+
+
+
+---------------    Simulation step number 81    ---------------
+      Current time (days)     810
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 81/90 at day 810/900, date = 21-Mar-2017
+
+Starting time step 0, stepsize 10 days, at day 810/820, date = 21-Mar-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.020e-04  2.930e-05  3.893e-04  1.422e-02  3.082e-03  4.599e-03
+   1  3.645e-08  1.282e-08  1.055e-06  6.292e-04  1.389e-04  7.406e-03
+   2  3.658e-08  3.329e-08  2.936e-08  5.463e-05  6.503e-06  8.421e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 68.7121858549372 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 810 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 820 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.086735 seconds; total solver time 7.342206 seconds.
+
+
+
+---------------    Simulation step number 82    ---------------
+      Current time (days)     820
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 82/90 at day 820/900, date = 31-Mar-2017
+
+Starting time step 0, stepsize 10 days, at day 820/830, date = 31-Mar-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.021e-04  2.858e-05  3.945e-04  1.485e-02  3.070e-03  4.620e-03
+   1  1.108e-07  5.161e-08  3.787e-07  3.843e-03  2.299e-04  4.474e-02
+   2  9.929e-09  1.187e-08  6.616e-09  2.345e-04  4.113e-06  1.173e-03
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.48743619767278 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 820 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 830 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.085854 seconds; total solver time 7.428060 seconds.
+
+
+
+---------------    Simulation step number 83    ---------------
+      Current time (days)     830
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 83/90 at day 830/900, date = 10-Apr-2017
+
+Starting time step 0, stepsize 10 days, at day 830/840, date = 10-Apr-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.024e-04  2.782e-05  3.999e-04  1.521e-02  3.082e-03  4.717e-03
+   1  7.492e-08  3.881e-08  8.840e-07  2.957e-03  1.153e-04  1.172e-02
+   2  2.947e-08  1.271e-08  1.695e-08  1.576e-04  6.783e-06  1.210e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.24827180560142 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 830 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 840 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.081886 seconds; total solver time 7.509946 seconds.
+
+
+
+---------------    Simulation step number 84    ---------------
+      Current time (days)     840
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 84/90 at day 840/900, date = 20-Apr-2017
+
+Starting time step 0, stepsize 10 days, at day 840/850, date = 20-Apr-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.011e-04  2.703e-05  4.038e-04  1.525e-02  3.069e-03  4.698e-03
+   1  1.083e-07  3.726e-08  8.782e-07  1.652e-03  1.362e-03  9.258e-03
+   2  2.178e-09  7.568e-09  2.174e-09  9.431e-05  6.825e-06  6.428e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 68.05329814425292 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 840 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 850 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.080894 seconds; total solver time 7.590839 seconds.
+
+
+
+---------------    Simulation step number 85    ---------------
+      Current time (days)     850
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 85/90 at day 850/900, date = 30-Apr-2017
+
+Starting time step 0, stepsize 10 days, at day 850/860, date = 30-Apr-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.017e-04  2.622e-05  4.095e-04  1.494e-02  3.040e-03  4.707e-03
+    Switching control mode for well PRODU26 from ORAT to BHP
+   1  7.451e-08  1.984e-07  1.285e-06  1.908e-03  1.625e-03  2.660e-02
+   2  3.575e-09  3.417e-09  5.662e-10  2.253e-04  3.567e-06  2.832e-04
+    Well PRODU26 control mode changed from ORAT to BHP
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 68.02068792950297 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 850 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 860 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.077168 seconds; total solver time 7.668007 seconds.
+
+
+
+---------------    Simulation step number 86    ---------------
+      Current time (days)     860
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 86/90 at day 860/900, date = 10-May-2017
+
+Starting time step 0, stepsize 10 days, at day 860/870, date = 10-May-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.012e-04  2.570e-05  4.143e-04  1.419e-02  2.981e-03  4.784e-03
+   1  7.822e-08  1.066e-07  8.541e-07  1.770e-03  4.838e-05  6.755e-03
+   2  6.368e-09  4.639e-11  4.183e-09  1.752e-04  1.211e-06  1.540e-04
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 67.92440386822203 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 860 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 870 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.093115 seconds; total solver time 7.761123 seconds.
+
+
+
+---------------    Simulation step number 87    ---------------
+      Current time (days)     870
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 87/90 at day 870/900, date = 20-May-2017
+
+Starting time step 0, stepsize 10 days, at day 870/880, date = 20-May-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.008e-04  2.548e-05  4.194e-04  1.416e-02  2.923e-03  4.806e-03
+   1  7.834e-08  1.016e-07  1.230e-06  4.065e-03  9.391e-05  6.299e-02
+   2  1.994e-08  1.475e-09  1.310e-08  1.170e-04  3.104e-06  3.397e-03
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 67.78609849357254 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  2 (0.0sec)
+Sub steps started at time = 870 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 880 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.095515 seconds; total solver time 7.856638 seconds.
+
+
+
+---------------    Simulation step number 88    ---------------
+      Current time (days)     880
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 88/90 at day 880/900, date = 30-May-2017
+
+Starting time step 0, stepsize 10 days, at day 880/890, date = 30-May-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  3.999e-04  2.525e-05  4.244e-04  1.460e-02  2.919e-03  4.769e-03
+   1  5.714e-08  3.835e-08  1.182e-06  1.218e-03  5.334e-05  9.173e-02
+   2  1.380e-07  5.524e-08  6.225e-08  2.321e-04  8.125e-06  5.425e-04
+   3  1.016e-10  1.422e-10  3.753e-11  1.778e-07  1.546e-07  1.133e-06
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 67.67289099138588 days
+Suggested next time step size (from iteration target): 30 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  4 (0.1sec)
+Sub steps started at time = 880 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 890 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.109180 seconds; total solver time 7.965818 seconds.
+
+
+
+---------------    Simulation step number 89    ---------------
+      Current time (days)     890
+      Current stepsize (days) 10
+      Total time (days)       900
+
+
+
+Report step 89/90 at day 890/900, date = 09-Jun-2017
+
+Starting time step 0, stepsize 10 days, at day 890/900, date = 09-Jun-2017
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  3.996e-04  2.502e-05  4.306e-04  1.493e-02  2.899e-03  4.735e-03
+   1  4.741e-08  3.673e-08  1.151e-06  1.515e-03  8.162e-05  1.035e-02
+   2  3.002e-08  8.421e-09  1.867e-08  6.284e-05  3.513e-06  5.340e-05
+Overall linear iterations used: 3
+Suggested next time step size (from PID controller): 67.47645681261514 days
+Suggested next time step size (from iteration target): 34.00000000000001 days
+ Newton its= 2, linearizations= 3 (0.0sec), linear its=  3 (0.0sec)
+Sub steps started at time = 890 (days)
+ step[ 0 ] = 10 (days)
+sub steps end time = 900 (days)
+Suggested next step size = 30 (days)
+
+Time step took 0.087555 seconds; total solver time 8.053373 seconds.
+
+
+
+================    End of simulation     ===============
+
+Number of MPI processes:         1
+Threads per MPI process:         2
+Setup time:                      0.15 s
+  Deck input:                    0.05 s
+Number of timesteps:            92
+Simulation time:                 8.05 s
+  Assembly time:                 2.90 s (Wasted: 0.0 s; 0.0%)
+    Well assembly:               0.24 s (Wasted: 0.0 s; 0.0%)
+  Linear solve time:             3.22 s (Wasted: 0.0 s; 0.0%)
+    Linear setup:                1.88 s (Wasted: 0.0 s; 0.0%)
+  Props/update time:             0.87 s (Wasted: 0.0 s; 0.0%)
+  Pre/post step:                 0.85 s (Wasted: 0.0 s; 0.0%)
+  Output write time:             0.06 s
+Overall Linearizations:        292      (Wasted:     0; 0.0%)
+Overall Newton Iterations:     200      (Wasted:     0; 0.0%)
+Overall Linear Iterations:     233      (Wasted:     0; 0.0%)
+
+
+
+Error summary:
+Warnings          1
+Info              369
+Errors            0
+Bugs              0
+Debug             938
+Problems          0
+

@@ -1,0 +1,563 @@
+
+
+
+ ########  #          ######   #           #
+ #         #         #      #   #         # 
+ #####     #         #      #    #   #   #  
+ #         #         #      #     # # # #   
+ #         #######    ######       #   #    
+
+Flow is a simulator for fully implicit three-phase black-oil flow, and is part of OPM.
+For more information visit: https://opm-project.org 
+
+Flow Version     =  2025.10 (unknown git version)
+Machine name     =  huangkais-MacBook-Air.local (Number of logical cores: 10, Memory size: 16384.00 MB) 
+Operating system =  Darwin arm64 (Kernel: 25.3.0, Darwin Kernel Version 25.3.0: Wed Jan 28 20:49:24 PST 2026; root:xnu-12377.81.4~5/RELEASE_ARM64_T8132 )
+Build time       =  2025-10-24 at 07:45:02 hrs
+User             =  root
+Simulation started on 02-03-2026 at 19:13:00 hrs
+Using 1 MPI processes with 2 OMP threads on each 
+Parameters used by Flow:
+# [known parameters which were specified at run-time]
+EclDeckFileName="/Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA" # default: ""
+OutputDir="/Users/huangkai/Documents/Share/opm-data/spe1/case1outputs" # default: ""
+# [parameters which were specified at compile-time]
+AcceleratorMode="none"
+ActionParsingStrictness="normal"
+AddCorners="0"
+AllowDistributedWells="0"
+AllowSplittingInactiveWells="1"
+AlternativeWellRateInit="1"
+CheckGroupConstraintsInnerWellIterations="1"
+CheckSatfuncConsistency="1"
+ContinueOnConvergenceError="0"
+ConvergenceMonitoring="0"
+ConvergenceMonitoringCutOff="6"
+ConvergenceMonitoringDecayFactor="0.75"
+CprReuseInterval="30"
+CprReuseSetup="4"
+CprWeightsThreadParallel="0"
+DbhpMaxRel="1"
+DebugEmitCellPartition="0"
+DebugVerbosityLevel="1"
+DpMaxRel="0.3"
+DsMax="0.2"
+DwellFractionMax="0.2"
+EclOutputDoublePrecision="0"
+EclOutputInterval="-1"
+EdgeConformal="0"
+EdgeWeightsMethod="transmissibility"
+EnableAdaptiveTimeStepping="1"
+EnableAsyncEclOutput="1"
+EnableAsyncVtkOutput="1"
+EnableDriftCompensation="0"
+EnableDryRun="auto"
+EnableEclOutput="1"
+EnableEsmry="0"
+EnableGravity="1"
+EnableGridAdaptation="0"
+EnableIntensiveQuantityCache="1"
+EnableLoggingFalloutWarning="0"
+EnableOpmRstFile="0"
+EnableStorageCache="1"
+EnableTerminalOutput="1"
+EnableThermodynamicHints="0"
+EnableTuning="0"
+EnableVtkOutput="0"
+EnableWellOperabilityCheck="1"
+EnableWellOperabilityCheckIter="0"
+EnableWriteAllSolutions="0"
+EndTime="1e+100"
+ExplicitRockCompaction="0"
+ExternalPartition=""
+ForceDisableFluidInPlaceOutput="0"
+ForceDisableResvFluidInPlaceOutput="0"
+FullTimeStepInitially="0"
+GpuAwareMpi="0"
+GpuDeviceId="0"
+HyNeConfigFile="hybridNewtonConfig.json"
+IgnoreKeywords=""
+IluFillinLevel="0"
+IluRedblack="0"
+IluRelaxation="0.9"
+IluReorderSpheres="0"
+ImbalanceTol="1.1"
+InitialTimeStepInDays="1"
+InitialTimeStepSize="86400"
+InjMultDampMult="0.9"
+InjMultMinDampFactor="0.05"
+InjMultOscThreshold="0.1"
+InputSkipMode="100"
+LinearSolver="cprw"
+LinearSolverAccelerator="cpu"
+LinearSolverIgnoreConvergenceFailure="0"
+LinearSolverMaxIter="200"
+LinearSolverPrintJsonDefinition="1"
+LinearSolverReduction="0.01"
+LinearSolverRestart="40"
+LinearSolverVerbosity="0"
+LoadFile=""
+LoadStep="-1"
+LocalDomainsOrderingMeasure="maxpressure"
+LocalDomainsPartitionWellNeighborLevels="1"
+LocalDomainsPartitioningImbalance="1.03"
+LocalDomainsPartitioningMethod="zoltan"
+LocalSolveApproach="gauss-seidel"
+LocalToleranceScalingCnv="0.1"
+LocalToleranceScalingMb="1"
+LocalWellSolveControlSwitching="1"
+MatrixAddWellContributions="0"
+MaxInnerIterMsWells="100"
+MaxInnerIterWells="50"
+MaxLocalSolveIterations="20"
+MaxNewtonIterationsWithInnerWellIterations="8"
+MaxPressureChangeMsWells="1e+06"
+MaxResidualAllowed="1e+07"
+MaxSinglePrecisionDays="20"
+MaxTemperatureChange="5"
+MaxTimeStepDivisions="10"
+MaxTimeStepSize="inf"
+MaxWellStatusSwitchForWells="99"
+MaxWellStatusSwitchInInnerIterWells="99"
+MaxWelleqIter="30"
+MaximumNumberOfGroupSwitches="3"
+MaximumNumberOfWellSwitches="3"
+MaximumWaterSaturation="1"
+MetisParams="default"
+MiluVariant="ilu"
+MinStrictCnvIter="-1"
+MinStrictMbIter="-1"
+MinTimeStepBasedOnNewtonIterations="0"
+MinTimeStepBeforeShuttingProblematicWellsInDays="0.01"
+MinTimeStepSize="0"
+NetworkMaxOuterIterations="10"
+NetworkMaxPressureUpdateInBars="5"
+NetworkMaxStrictOuterIterations="10"
+NetworkMaxSubIterations="20"
+NetworkPressureUpdateDampingFactor="0.1"
+NewtonMaxError="1e+100"
+NewtonMaxIterations="20"
+NewtonMaxRelax="0.5"
+NewtonMinIterations="2"
+NewtonRelaxationType="dampen"
+NewtonTargetIterations="10"
+NewtonTolerance="0.01"
+NewtonVerbose="1"
+NewtonWriteConvergence="0"
+NlddLocalLinearSolver="ilu0"
+NlddLocalLinearSolverMaxIter="200"
+NlddLocalLinearSolverReduction="0.01"
+NlddNumInitialNewtonIter="1"
+NlddRelativeMobilityChangeTol="0.1"
+NonlinearSolver="newton"
+NumLocalDomains="0"
+NumOverlap="1"
+NumPressurePointsEquil="2000"
+NumSatfuncConsistencySamplePoints="5"
+NupcolGroupRateTolerance="0.001"
+OpenclIluParallel="1"
+OpenclPlatformId="0"
+OutputExtraConvergenceInfo="none"
+OutputInterval="1"
+OutputMode="all"
+OwnerCellsFirst="1"
+ParameterFile=""
+ParsingStrictness="normal"
+PartitionMethod="zoltanwell"
+PreSolveNetwork="1"
+PredeterminedTimeStepsFile=""
+PressureMax="1e+99"
+PressureMin="-1e+99"
+PressureScale="1"
+PriVarOscilationThreshold="1e-05"
+PrintParameters="2"
+ProjectSaturations="0"
+RegularizationFactorWells="100"
+RelaxedLinearSolverReduction="0.01"
+RelaxedMaxPvFraction="0.03"
+RelaxedPressureTolMsw="10000"
+RelaxedWellFlowTol="0.001"
+RestartTime="-1e+35"
+RestartWritingInterval="16777215"
+SaveFile=""
+SaveStep=""
+ScaleLinearSystem="0"
+SchedRestart="0"
+SerialPartitioning="0"
+ShutUnsolvableWells="1"
+Slave="0"
+SolveWelleqInitially="1"
+SolverContinueOnConvergenceFailure="0"
+SolverGrowthFactor="2"
+SolverMaxGrowth="3"
+SolverMaxRestarts="10"
+SolverMaxTimeStepInDays="365"
+SolverMinTimeStep="1e-12"
+SolverRestartFactor="0.33"
+SolverVerbosity="1"
+StrictInnerIterWells="40"
+StrictOuterIterWells="6"
+TemperatureMax="1e+09"
+TemperatureMin="0"
+ThreadsPerProcess="2"
+TimeStepAfterEventInDays="-1"
+TimeStepControl="pid+newtoniteration"
+TimeStepControlDecayDampingFactor="1"
+TimeStepControlDecayRate="0.75"
+TimeStepControlFileName="timesteps"
+TimeStepControlGrowthDampingFactor="3.2"
+TimeStepControlGrowthRate="1.25"
+TimeStepControlMaxReductionTimeStep="0.1"
+TimeStepControlParameters="0.125;0.25;0.125;0.75;0.25"
+TimeStepControlRejectCompletedStep="0"
+TimeStepControlSafetyFactor="0.8"
+TimeStepControlTargetIterations="30"
+TimeStepControlTargetNewtonIterations="8"
+TimeStepControlTolerance="0.1"
+TimeStepControlToleranceTestVersion="standard"
+TimeStepVerbosity="1"
+ToleranceCnv="0.01"
+ToleranceCnvEnergy="0.01"
+ToleranceCnvEnergyRelaxed="1"
+ToleranceCnvRelaxed="1"
+ToleranceEnergyBalance="1e-07"
+ToleranceEnergyBalanceRelaxed="1e-06"
+ToleranceMb="1e-07"
+ToleranceMbRelaxed="1e-06"
+TolerancePressureMsWells="1000"
+ToleranceWellControl="1e-07"
+ToleranceWells="0.0001"
+UpdateEquationsScaling="0"
+UseAverageDensityMsWells="0"
+UseGmres="0"
+UseHyNe="0"
+UseImplicitIpr="1"
+UseMultisegmentWell="1"
+UseUpdateStabilization="1"
+VerifyGpuAwareMpi="0"
+VtkWriteAverageMolarMasses="0"
+VtkWriteDensities="1"
+VtkWriteDiffusionCoefficients="0"
+VtkWriteDofIndex="0"
+VtkWriteEffectiveDiffusionCoefficients="0"
+VtkWriteExtrusionFactor="0"
+VtkWriteFilterVelocities="0"
+VtkWriteFugacities="0"
+VtkWriteFugacityCoeffs="0"
+VtkWriteGasDissolutionFactor="0"
+VtkWriteGasFormationVolumeFactor="0"
+VtkWriteGasSaturationPressure="0"
+VtkWriteIntrinsicPermeabilities="0"
+VtkWriteMassFractions="0"
+VtkWriteMobilities="0"
+VtkWriteMolarities="0"
+VtkWriteMoleFractions="1"
+VtkWriteOilFormationVolumeFactor="0"
+VtkWriteOilSaturationPressure="0"
+VtkWriteOilVaporizationFactor="0"
+VtkWritePorosity="1"
+VtkWritePotentialGradients="0"
+VtkWritePressures="1"
+VtkWritePrimaryVars="0"
+VtkWritePrimaryVarsMeaning="0"
+VtkWriteProcessRank="0"
+VtkWriteRelativePermeabilities="1"
+VtkWriteSaturatedGasOilVaporizationFactor="0"
+VtkWriteSaturatedOilGasDissolutionFactor="0"
+VtkWriteSaturationRatios="0"
+VtkWriteSaturations="1"
+VtkWriteTemperature="1"
+VtkWriteTortuosities="0"
+VtkWriteTotalMassFractions="0"
+VtkWriteTotalMoleFractions="0"
+VtkWriteTracerConcentration="0"
+VtkWriteViscosities="0"
+VtkWriteWaterFormationVolumeFactor="0"
+WaterOnlyThreshold="1"
+WellGroupConstraintsMaxIterations="1"
+ZoltanImbalanceTol="1.1"
+ZoltanParams="graph"
+ZoltanPhgEdgeSizeThreshold="0.35"
+
+Reading deck file '/Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA'
+    0 Reading RUNSPEC  in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 20
+    1 Reading TITLE    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 23
+    2 Reading DIMENS   in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 26
+    3 Reading EQLDIMS  in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 31
+    4 Reading TABDIMS  in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 36
+    5 Reading OIL      in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 39
+    6 Reading GAS      in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 40
+    7 Reading WATER    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 41
+    8 Reading DISGAS   in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 42
+    9 Reading FIELD    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 46
+   10 Reading START    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 48
+   11 Reading WELLDIMS in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 51
+   12 Reading UNIFOUT  in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 62
+   13 Reading GRID     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 64
+   14 Reading INIT     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 71
+   15 Reading NOECHO   in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 75
+   16 Reading DX       in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 77
+   17 Reading DY       in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 80
+   18 Reading DZ       in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 83
+   19 Reading TOPS     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 87
+   20 Reading ECHO     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 91
+   21 Reading PORO     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2226
+   22 Reading PERMX    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2258
+   23 Reading PERMY    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2290
+   24 Reading PERMZ    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2322
+   25 Reading PROPS    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2356
+   26 Reading PVTW     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2359
+   27 Reading ROCK     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2372
+   28 Reading SWOF     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2379
+   29 Reading SGOF     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2408
+   30 Reading DENSITY  in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2438
+   31 Reading PVDG     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2448
+   32 Reading PVTO     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2469
+   33 Reading SOLUTION in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2499
+   34 Reading EQUIL    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2502
+   35 Reading RSVD     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2522
+   36 Reading SUMMARY  in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2530
+   37 Reading FOPR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2534
+   38 Reading WGOR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2538
+   39 Reading FGOR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2543
+   40 Reading BPR      in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2546
+   41 Reading BGSAT    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2552
+   42 Reading WBHP     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2565
+   43 Reading WGIR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2569
+   44 Reading WGIT     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2573
+   45 Reading WGPR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2577
+   46 Reading WGPT     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2581
+   47 Reading WOIR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2585
+   48 Reading WOIT     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2589
+   49 Reading WOPR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2593
+   50 Reading WOPT     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2597
+   51 Reading WWIR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2601
+   52 Reading WWIT     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2605
+   53 Reading WWPR     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2609
+   54 Reading WWPT     in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2613
+   55 Reading SCHEDULE in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2617
+   56 Reading RPTSCHED in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2619
+   57 Reading RPTRST   in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2622
+   58 Reading DRSDT    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2627
+   59 Reading WELSPECS in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2632
+   60 Reading COMPDAT  in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2641
+   61 Reading WCONPROD in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2651
+   62 Reading WCONINJE in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2660
+   63 Reading TSTEP    in /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2668
+Unsupported keywords or keyword items:
+
+  NOECHO: keyword not supported
+  In file: /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA, line 75
+
+  ECHO: keyword not supported
+  In file: /Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA, line 91
+
+Creating grid from keywords DX, DY, DZ and TOPS
+3 fluid phases are active
+
+Processing dynamic information from
+/Users/huangkai/Documents/Share/opm-data/spe1/case1Input/SPE1CASE1.DATA line 2617
+Initializing report step 0/1 at 2015-01-01 0 DAYS line 2617
+Processing keyword RPTSCHED at line 2619
+Processing keyword RPTRST at line 2622
+Processing keyword DRSDT at line 2627
+Processing keyword WELSPECS at line 2632
+Processing keyword COMPDAT at line 2641
+Processing keyword WCONPROD at line 2651
+Processing keyword WCONINJE at line 2660
+Complete report step 1 (30 DAYS) at 2015-01-31 (0 DAYS)
+
+
+Processing grid
+Total number of active cells: 300 / total pore volume: 534322820 RB
+
+Property tree for linear solvers:
+{
+    "maxiter": "20",
+    "tol": "0.0050000000000000001",
+    "verbosity": "0",
+    "solver": "bicgstab",
+    "preconditioner": {
+        "type": "cprw",
+        "use_well_weights": "false",
+        "add_wells": "true",
+        "weight_type": "trueimpes",
+        "pre_smooth": "0",
+        "post_smooth": "1",
+        "finesmoother": {
+            "type": "paroverilu0",
+            "relaxation": "1"
+        },
+        "verbosity": "0",
+        "coarsesolver": {
+            "maxiter": "1",
+            "tol": "0.10000000000000001",
+            "solver": "loopsolver",
+            "verbosity": "0",
+            "preconditioner": {
+                "type": "amg",
+                "alpha": "0.33333333333300003",
+                "relaxation": "1",
+                "iterations": "1",
+                "coarsenTarget": "1200",
+                "pre_smooth": "1",
+                "post_smooth": "1",
+                "beta": "0",
+                "smoother": "ilu0",
+                "verbosity": "0",
+                "maxlevel": "15",
+                "skip_isolated": "0",
+                "accumulate": "1",
+                "prolongationdamping": "1",
+                "maxdistance": "2",
+                "maxconnectivity": "15",
+                "maxaggsize": "6",
+                "minaggsize": "4"
+            }
+        }
+    }
+}
+
+
+
+================ Starting main simulation loop ===============
+
+
+
+---------------    Simulation step number 0    ---------------
+      Current time (days)     0
+      Current stepsize (days) 30
+      Total time (days)       30
+
+
+
+Report step  0/1 at day 0/30, date = 01-Jan-2015
+Using Newton nonlinear solver.
+
+Starting time step 0, stepsize 1 days, at day 0/30, date = 01-Jan-2015
+Restart file written for report step 0/1, date = 01-Jan-2015 00:00:00
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  6.273e-05  0.000e+00  9.486e-05  1.255e-02  0.000e+00  6.358e-02
+Linear system blocksize: 3 size:     300 block nonzeroes:      1780
+   1  7.937e-05  3.136e-09  8.628e-05  3.951e-02  1.787e-07  4.323e-02
+   2  2.990e-07  5.483e-10  3.074e-06  3.384e-03  5.132e-08  3.913e-03
+   3  3.121e-10  3.417e-12  1.339e-08  2.877e-05  3.598e-10  3.331e-05
+Overall linear iterations used: 2
+Suggested next time step size (from PID controller): 5.999885765152575 days
+Suggested next time step size (from iteration target): 3 days
+ Newton its= 3, linearizations= 4 (0.0sec), linear its=  2 (0.0sec)
+
+Starting time step 1, stepsize 3 days, at day 1/30, date = 02-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  1.882e-04  0.000e+00  2.844e-04  1.488e-01  0.000e+00  1.045e-01
+   1  2.388e-06  1.378e-08  2.668e-05  1.872e-02  5.309e-07  6.013e-02
+   2  1.905e-07  8.098e-11  4.952e-07  1.705e-03  8.004e-09  4.118e-03
+   3  1.768e-07  3.416e-14  1.504e-07  5.520e-05  3.298e-12  4.991e-05
+   4  3.384e-13  3.636e-16  3.896e-12  6.369e-10  1.135e-14  1.887e-09
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 7.609411828178496 days
+Suggested next time step size (from iteration target): 7.8 days
+ Newton its= 4, linearizations= 5 (0.0sec), linear its=  4 (0.0sec)
+
+Starting time step 2, stepsize 7.60941 days, at day 4/30, date = 05-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  4.773e-04  0.000e+00  7.205e-04  2.315e-01  0.000e+00  1.734e-01
+   1  4.694e-06  2.624e-08  4.970e-05  3.487e-02  2.805e-07  3.961e-02
+   2  2.765e-06  1.017e-10  2.366e-06  6.537e-04  9.010e-09  4.496e-03
+   3  3.663e-07  2.813e-14  3.501e-07  9.841e-05  2.081e-12  9.455e-05
+   4  1.278e-10  6.905e-16  1.342e-10  3.489e-08  1.422e-14  3.554e-08
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 18.691564073102505 days
+Suggested next time step size (from iteration target): 19.78447075326409 days
+ Newton its= 4, linearizations= 5 (0.0sec), linear its=  4 (0.0sec)
+
+Starting time step 3, stepsize 18.3906 days, at day 11.6094/30, date = 12-Jan-2015
+Iter    MB(O)      MB(W)      MB(G)      CNV(O)     CNV(W)     CNV(G) 
+   0  1.153e-03  0.000e+00  1.736e-03  2.036e-01  0.000e+00  1.652e-01
+   1  9.222e-05  4.027e-08  4.923e-06  7.557e-02  2.660e-07  2.337e-01
+   2  4.708e-05  3.501e-10  5.127e-05  1.435e-02  1.745e-08  1.133e-01
+   3  2.306e-05  2.897e-11  2.072e-05  4.617e-03  6.628e-10  7.095e-03
+   4  1.166e-08  3.545e-13  1.504e-08  3.902e-05  8.730e-12  5.066e-05
+Overall linear iterations used: 4
+Suggested next time step size (from PID controller): 43.52035430088177 days
+Suggested next time step size (from iteration target): 47.81552924673591 days
+ Newton its= 4, linearizations= 5 (0.0sec), linear its=  4 (0.0sec)
+Sub steps started at time = 0 (days)
+ step[ 0 ] = 1 (days)
+ step[ 1 ] = 3 (days)
+ step[ 2 ] = 7.60941 (days)
+ step[ 3 ] = 18.3906 (days)
+sub steps end time = 30 (days)
+Suggested next step size = 43.5204 (days)
+
+Time step took 0.013022 seconds; total solver time 0.013022 seconds.
+
+                              **************************************************************************
+  WELLS    AT        30  DAYS *                 SPE1 - CASE 1                                          *
+  REPORT    1    31 Jan 2015  *                                             Flow  version     2025.10  *
+                              **************************************************************************
+
+
+======================================================= PRODUCTION REPORT =======================================================
+ :  WELL  : LOCATION  :CTRL:    OIL    :   WATER   :    GAS    :   FLUID   :   WATER   : GAS/OIL  :  WAT/GAS   : BHP OR : THP OR :
+ :  NAME  :  (I,J,K)  :MODE:   RATE    :   RATE    :   RATE    : RES.VOL.  :    CUT    :  RATIO   :   RATIO    :CON.PR. :BLK.PR. :
+ :        :           :    :  STB/DAY  :  STB/DAY  : MSCF/DAY  :  RB/DAY   :           : MSCF/STB :  STB/MSCF  :  PSIA  :  PSIA  :
+=================================================================================================================================
+:FIELD   :           :    :    20000.0:        0.0:    24894.3:    33258.6:      0.000:      1.24:      0.0000:        :        :
+:G1      :           :    :    20000.0:        0.0:    24894.3:    33258.6:      0.000:      1.24:      0.0000:        :        :
+:PROD    : 10, 10    :ORAT:    20000.0:       -0.0:    24894.3:    33258.6:     -0.000:      1.24:      0.0000:  2299.5:     0.0:
+ :--------:-----------:----:-----------:-----------:-----------:-----------:-----------:----------:------------:--------:--------:
+
+============================================= INJECTION REPORT ==============================================
+ :  WELL  : LOCATION  : CTRL : CTRL : CTRL :    OIL    :   WATER   :    GAS    :   FLUID   : BHP OR : THP OR :
+ :  NAME  :  (I,J,K)  : MODE : MODE : MODE :   RATE    :   RATE    :   RATE    : RES.VOL.  :CON.PR. :BLK.PR. :
+ :        :           : OIL  : WAT  : GAS  :  STB/DAY  :  STB/DAY  : MSCF/DAY  :  RB/DAY   :  PSIA  :  PSIA  :
+=============================================================================================================
+:FIELD   :           :      :      :      :        0.0:        0.0:   100000.0:    67428.0:        :        :
+:G1      :           :      :      :      :        0.0:        0.0:   100000.0:    67428.0:        :        :
+:INJ     :  1,  1    :      :      :  GRAT:        0.0:        0.0:   100000.0:    67428.0:  7001.0:     0.0:
+ :--------:-----------:------:------:------:-----------:-----------:-----------:-----------:--------:--------:
+
+============================================== CUMULATIVE PRODUCTION/INJECTION TOTALS ==============================================
+ :  WELL  : LOCATION  :  WELL  :CTRL:    OIL    :   WATER   :    GAS    :   Prod    :    OIL    :   WATER   :    GAS    :    INJ    :
+ :  NAME  :  (I,J,K)  :  TYPE  :MODE:   PROD    :   PROD    :   PROD    : RES.VOL.  :    INJ    :    INJ    :    INJ    : RES.VOL.  :
+ :        :           :        :    :   MSTB    :   MSTB    :   MMSCF   :    MRB    :   MSTB    :   MSTB    :   MMSCF   :    MRB    :
+====================================================================================================================================
+:FIELD   :           :        :    :      600.0:        0.0:        0.8:     1000.7:        0.0:        0.0:        3.0:     2026.9:
+:G1      :           :        :    :      600.0:        0.0:        0.8:     1000.7:        0.0:        0.0:        3.0:     2026.9:
+:PROD    : 10, 10    :    PROD:ORAT:      600.0:        0.0:        0.8:     1000.7:        0.0:        0.0:        0.0:        0.0:
+:INJ     :  1,  1    :     INJ:GRAT:        0.0:        0.0:        0.0:        0.0:        0.0:        0.0:        3.0:     2026.9:
+ :--------:-----------:--------:----:-----------:-----------:-----------:-----------:-----------:-----------:-----------:-----------:
+
+Restart file written for report step 1/1, date = 31-Jan-2015 00:00:00
+
+
+================    End of simulation     ===============
+
+Number of MPI processes:         1
+Threads per MPI process:         2
+Setup time:                      0.02 s
+  Deck input:                    0.01 s
+Number of timesteps:             4
+Simulation time:                 0.01 s
+  Assembly time:                 0.00 s (Wasted: 0.0 s; 0.0%)
+    Well assembly:               0.00 s (Wasted: 0.0 s; 0.0%)
+  Linear solve time:             0.01 s (Wasted: 0.0 s; 0.0%)
+    Linear setup:                0.01 s (Wasted: 0.0 s; 0.0%)
+  Props/update time:             0.00 s (Wasted: 0.0 s; 0.0%)
+  Pre/post step:                 0.00 s (Wasted: 0.0 s; 0.0%)
+  Output write time:             0.00 s
+Overall Linearizations:         19      (Wasted:     0; 0.0%)
+Overall Newton Iterations:      15      (Wasted:     0; 0.0%)
+Overall Linear Iterations:      14      (Wasted:     0; 0.0%)
+
+
+
+Error summary:
+Warnings          1
+Info              96
+Errors            0
+Bugs              0
+Debug             39
+Problems          0
+
